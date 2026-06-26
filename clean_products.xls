@@ -1,0 +1,1001 @@
+ProductID,ProductName,Category,Price,Discount,Rating,NumberOfReviews,Availability,Final_Price,Estimated_Revenue,Average_Score
+P1,A Light in the Attic,Romance,51.77,28,3,319,In stock,37.2744,11890.5336,957
+P2,Tipping the Velvet,Romance,53.74,17,1,37,In stock,44.604200000000006,1650.3554000000001,37
+P3,Soumission,Science,50.1,12,1,423,In stock,44.088,18649.224000000002,423
+P4,Sharp Objects,Science,47.82,12,4,197,In stock,42.0816,8290.075200000001,788
+P5,Sapiens: A Brief History of Humankind,History,54.23,25,5,427,In stock,40.6725,17367.1575,2135
+P6,The Requiem Red,Science,22.65,13,1,361,In stock,19.7055,7113.6855000000005,361
+P7,The Dirty Little Secrets of Getting Your Dream Job,Romance,33.34,17,4,262,In stock,27.672200000000004,7250.116400000001,1048
+P8,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",Technology,17.93,19,3,360,In stock,14.523299999999999,5228.388,1080
+P9,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,Technology,22.6,9,4,169,In stock,20.566000000000003,3475.6540000000005,676
+P10,The Black Maria,Science,52.15,5,1,22,In stock,49.5425,1089.935,22
+P11,"Starving Hearts (Triangular Trade Trilogy, #1)",Technology,13.99,23,2,235,In stock,10.772300000000001,2531.4905000000003,470
+P12,Shakespeare's Sonnets,Romance,20.66,11,4,313,In stock,18.3874,5755.2562,1252
+P13,Set Me Free,Science,17.46,13,5,328,In stock,15.1902,4982.3856000000005,1640
+P14,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),Technology,52.29,24,5,464,In stock,39.7404,18439.5456,2320
+P15,Rip it Up and Start Again,Science,35.02,11,5,303,In stock,31.167800000000003,9443.843400000002,1515
+P16,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",Romance,57.25,13,3,33,In stock,49.8075,1643.6474999999998,99
+P17,Olio,History,23.88,22,1,262,In stock,18.626399999999997,4880.116799999999,262
+P18,Mesaerion: The Best Science Fiction Stories 1800-1849,Romance,37.59,18,1,82,In stock,30.823800000000002,2527.5516000000002,82
+P19,Libertarianism for Beginners,Fiction,51.33,22,2,234,In stock,40.0374,9368.7516,468
+P20,It's Only the Himalayas,Fiction,45.17,24,2,494,In stock,34.3292,16958.6248,988
+P21,In Her Wake,History,12.84,10,1,168,In stock,11.556,1941.408,168
+P22,How Music Works,Science,37.32,28,2,117,In stock,26.8704,3143.8368,234
+P23,"Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More",Science,30.52,16,3,205,In stock,25.6368,5255.544,615
+P24,Chase Me (Paris Nights #2),Technology,25.27,26,5,261,In stock,18.6998,4880.6478,1305
+P25,Black Dust,Fiction,34.53,13,5,358,In stock,30.0411,10754.7138,1790
+P26,Birdsong: A Story in Pictures,History,54.64,24,3,332,In stock,41.526399999999995,13786.764799999999,996
+P27,America's Cradle of Quarterbacks: Western Pennsylvania's Football Factory from Johnny Unitas to Joe Montana,Technology,22.5,27,3,411,In stock,16.425,6750.675,1233
+P28,Aladdin and His Wonderful Lamp,Science,53.13,5,3,91,In stock,50.4735,4593.0885,273
+P29,Worlds Elsewhere: Journeys Around Shakespeareâs Globe,History,40.3,9,5,63,In stock,36.672999999999995,2310.399,315
+P30,Wall and Piece,Romance,44.18,6,4,327,In stock,41.5292,13580.048400000001,1308
+P31,The Four Agreements: A Practical Guide to Personal Freedom,History,17.66,8,5,430,In stock,16.2472,6986.295999999999,2150
+P32,The Five Love Languages: How to Express Heartfelt Commitment to Your Mate,History,31.05,6,3,104,In stock,29.187,3035.4480000000003,312
+P33,The Elephant Tree,Technology,23.82,23,5,218,In stock,18.3414,3998.4252,1090
+P34,The Bear and the Piano,Fiction,36.89,23,1,437,In stock,28.4053,12413.116100000001,437
+P35,Sophie's World,History,15.94,10,5,353,In stock,14.346,5064.138,1765
+P36,Penny Maybe,History,33.29,28,3,211,In stock,23.9688,5057.4168,633
+P37,Maude (1883-1993):She Grew Up with the country,Technology,18.02,24,2,110,In stock,13.6952,1506.472,220
+P38,"In a Dark, Dark Wood",Romance,19.63,5,1,115,In stock,18.6485,2144.5775,115
+P39,Behind Closed Doors,Technology,52.22,21,4,194,In stock,41.2538,8003.2372,776
+P40,You can't bury them all: Poems,Technology,33.63,8,2,402,In stock,30.939600000000002,12437.719200000001,804
+P41,Slow States of Collapse: Poems,Technology,57.31,21,3,500,In stock,45.2749,22637.45,1500
+P42,Reasons to Stay Alive,Technology,26.41,11,2,112,In stock,23.5049,2632.5488,224
+P43,Private Paris (Private #10),Romance,47.61,25,5,231,In stock,35.707499999999996,8248.432499999999,1155
+P44,#HigherSelfie: Wake Up Your Life. Free Your Soul. Find Your Tribe.,History,23.11,26,5,64,In stock,17.101399999999998,1094.4895999999999,320
+P45,Without Borders (Wanderlove #1),History,45.07,14,2,399,In stock,38.7602,15465.3198,798
+P46,When We Collided,Romance,31.77,12,1,22,In stock,27.9576,615.0672,22
+P47,"We Love You, Charlie Freeman",Romance,50.27,19,5,406,In stock,40.7187,16531.7922,2030
+P48,Untitled Collection: Sabbath Poems 2014,Fiction,14.27,6,4,320,In stock,13.4138,4292.416,1280
+P49,"Unseen City: The Majesty of Pigeons, the Discreet Charm of Snails & Other Wonders of the Urban Wilderness",Technology,44.18,19,4,426,In stock,35.7858,15244.750800000002,1704
+P50,Unicorn Tracks,Romance,18.78,18,3,449,In stock,15.399600000000001,6914.420400000001,1347
+P51,"Unbound: How Eight Technologies Made Us Human, Transformed Society, and Brought Our World to the Brink",History,25.52,14,1,68,In stock,21.9472,1492.4096,68
+P52,Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2),Romance,16.28,20,1,75,In stock,13.024000000000001,976.8000000000001,75
+P53,Throwing Rocks at the Google Bus: How Growth Became the Enemy of Prosperity,Romance,31.12,21,3,130,In stock,24.5848,3196.0240000000003,390
+P54,This One Summer,History,19.49,12,4,481,In stock,17.1512,8249.7272,1924
+P55,Thirst,Science,17.27,26,5,284,In stock,12.7798,3629.4632,1420
+P56,The Torch Is Passed: A Harding Family Story,History,19.09,5,1,223,In stock,18.1355,4044.2165,223
+P57,The Secret of Dreadwillow Carse,Romance,56.13,25,1,27,In stock,42.097500000000004,1136.6325000000002,27
+P58,"The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper!",Romance,56.41,24,1,134,In stock,42.8716,5744.7944,134
+P59,The Past Never Ends,Romance,56.5,13,4,30,In stock,49.155,1474.65,120
+P60,The Natural History of Us (The Fine Art of Pretending #2),History,45.22,20,3,113,In stock,36.176,4087.8880000000004,339
+P61,The Nameless City (The Nameless City #1),Science,38.16,26,4,155,In stock,28.2384,4376.952,620
+P62,The Murder That Never Was (Forensic Instincts #5),Romance,54.11,6,3,265,In stock,50.8634,13478.801,795
+P63,The Most Perfect Thing: Inside (and Outside) a Bird's Egg,Science,42.96,18,4,39,In stock,35.2272,1373.8608000000002,156
+P64,"The Mindfulness and Acceptance Workbook for Anxiety: A Guide to Breaking Free from Anxiety, Phobias, and Worry Using Acceptance and Commitment Therapy",Fiction,23.89,10,4,46,In stock,21.501,989.046,184
+P65,The Life-Changing Magic of Tidying Up: The Japanese Art of Decluttering and Organizing,Technology,16.77,11,3,435,In stock,14.9253,6492.5055,1305
+P66,"The Inefficiency Assassin: Time Management Tactics for Working Smarter, Not Longer",History,20.59,5,5,279,In stock,19.5605,5457.3795,1395
+P67,The Gutsy Girl: Escapades for Your Life of Epic Adventure,Technology,37.13,30,1,20,In stock,25.991,519.8199999999999,20
+P68,The Electric Pencil: Drawings from Inside State Hospital No. 3,Romance,56.06,5,1,395,In stock,53.257000000000005,21036.515000000003,395
+P69,The Death of Humanity: and the Case for Life,Romance,58.11,20,4,72,In stock,46.488,3347.136,288
+P70,"The Bulletproof Diet: Lose up to a Pound a Day, Reclaim Energy and Focus, Upgrade Your Life",History,49.05,29,3,257,In stock,34.8255,8950.1535,771
+P71,The Art Forger,History,40.76,11,3,455,In stock,36.276399999999995,16505.762,1365
+P72,The Age of Genius: The Seventeenth Century and the Birth of the Modern Mind,Romance,19.73,5,1,379,In stock,18.7435,7103.7865,379
+P73,The Activist's Tao Te Ching: Ancient Advice for a Modern Revolution,Romance,32.24,20,5,461,In stock,25.792,11890.112000000001,2305
+P74,Spark Joy: An Illustrated Master Class on the Art of Organizing and Tidying Up,History,41.83,18,4,171,In stock,34.3006,5865.4026,684
+P75,Soul Reader,Technology,39.58,30,2,260,In stock,27.706,7203.5599999999995,520
+P76,Security,Fiction,39.25,7,2,420,In stock,36.5025,15331.05,840
+P77,"Saga, Volume 6 (Saga (Collected Editions) #6)",History,25.02,18,3,264,In stock,20.516399999999997,5416.329599999999,792
+P78,"Saga, Volume 5 (Saga (Collected Editions) #5)",Science,51.04,8,2,327,In stock,46.9568,15354.8736,654
+P79,Reskilling America: Learning to Labor in the Twenty-First Century,History,19.83,22,2,143,In stock,15.467399999999998,2211.8381999999997,286
+P80,"Rat Queens, Vol. 3: Demons (Rat Queens (Collected Editions) #11-15)",Technology,50.4,28,3,496,In stock,36.288,17998.847999999998,1488
+P81,"Princess Jellyfish 2-in-1 Omnibus, Vol. 01 (Princess Jellyfish 2-in-1 Omnibus #1)",History,13.61,13,5,410,In stock,11.8407,4854.687,2050
+P82,Princess Between Worlds (Wide-Awake Princess #5),Technology,13.34,16,5,383,In stock,11.2056,4291.7448,1915
+P83,"Pop Gun War, Volume 1: Gift",Fiction,18.97,23,1,438,In stock,14.6069,6397.8222,438
+P84,"Political Suicide: Missteps, Peccadilloes, Bad Calls, Backroom Hijinx, Sordid Pasts, Rotten Breaks, and Just Plain Dumb Mistakes in the Annals of American Politics",Romance,36.28,25,2,361,In stock,27.21,9822.81,722
+P85,Patience,Romance,10.16,17,3,109,In stock,8.4328,919.1752,327
+P86,"Outcast, Vol. 1: A Darkness Surrounds Him (Outcast #1)",Romance,15.44,17,4,382,In stock,12.815199999999999,4895.4064,1528
+P87,orange: The Complete Collection 1 (orange: The Complete Collection #1),Science,48.41,16,1,365,In stock,40.6644,14842.506,365
+P88,Online Marketing for Busy Authors: A Step-By-Step Guide,Fiction,46.35,29,1,238,In stock,32.908500000000004,7832.223000000001,238
+P89,On a Midnight Clear,Fiction,14.07,6,3,217,In stock,13.2258,2869.9986,651
+P90,Obsidian (Lux #1),Science,14.86,30,2,318,In stock,10.402000000000001,3307.8360000000002,636
+P91,My Paris Kitchen: Recipes and Stories,Romance,33.37,7,2,305,In stock,31.0341,9465.4005,610
+P92,Masks and Shadows,Technology,56.4,6,2,44,In stock,53.016,2332.7039999999997,88
+P93,"Mama Tried: Traditional Italian Cooking for the Screwed, Crude, Vegan, and Tattooed",Romance,14.02,14,4,98,In stock,12.0572,1181.6056,392
+P94,"Lumberjanes, Vol. 2: Friendship to the Max (Lumberjanes #5-8)",Fiction,46.91,9,2,350,In stock,42.6881,14940.835,700
+P95,"Lumberjanes, Vol. 1: Beware the Kitten Holy (Lumberjanes #1-4)",Technology,45.61,12,3,58,In stock,40.1368,2327.9344,174
+P96,Lumberjanes Vol. 3: A Terrible Plan (Lumberjanes #9-12),Fiction,19.92,12,2,472,In stock,17.529600000000002,8273.971200000002,944
+P97,"Layered: Baking, Building, and Styling Spectacular Cakes",History,40.11,30,1,94,In stock,28.076999999999998,2639.238,94
+P98,Judo: Seven Steps to Black Belt (an Introductory Guide for Beginners),Technology,53.9,8,2,87,In stock,49.588,4314.156,174
+P99,Join,Romance,35.67,7,5,467,In stock,33.173100000000005,15491.837700000002,2335
+P100,In the Country We Love: My Family Divided,Romance,22.0,6,4,117,In stock,20.68,2419.56,468
+P101,Immunity: How Elie Metchnikoff Changed the Course of Modern Medicine,Romance,57.36,29,5,92,In stock,40.7256,3746.7552,460
+P102,"I Hate Fairyland, Vol. 1: Madly Ever After (I Hate Fairyland (Compilations) #1-5)",Technology,29.17,13,2,184,In stock,25.3779,4669.5336,368
+P103,I am a Hero Omnibus Volume 1,Technology,54.63,24,3,386,In stock,41.5188,16026.2568,1158
+P104,How to Be Miserable: 40 Strategies You Already Use,Technology,46.03,22,1,101,In stock,35.9034,3626.2434,101
+P105,Her Backup Boyfriend (The Sorensen Family #1),Science,33.97,11,1,59,In stock,30.2333,1783.7647,59
+P106,"Giant Days, Vol. 2 (Giant Days #5-8)",History,22.11,25,2,291,In stock,16.5825,4825.5075,582
+P107,Forever and Forever: The Courtship of Henry Longfellow and Fanny Appleton,Science,29.69,19,3,216,In stock,24.048900000000003,5194.562400000001,648
+P108,First and First (Five Boroughs #3),Technology,15.97,9,4,263,In stock,14.5327,3822.1001,1052
+P109,Fifty Shades Darker (Fifty Shades #2),Romance,21.96,13,1,388,In stock,19.1052,7412.8176,388
+P110,Everydata: The Misinformation Hidden in the Little Data You Consume Every Day,Romance,54.35,20,2,475,In stock,43.480000000000004,20653.000000000004,950
+P111,"Don't Be a Jerk: And Other Practical Advice from Dogen, Japan's Greatest Zen Master",Science,37.97,28,2,282,In stock,27.3384,7709.4288,564
+P112,Danganronpa Volume 1,History,51.99,14,4,426,In stock,44.711400000000005,19047.0564,1704
+P113,Crown of Midnight (Throne of Glass #2),History,43.29,11,3,485,In stock,38.5281,18686.128500000003,1455
+P114,"Codename Baboushka, Volume 1: The Conclave of Death",Technology,36.72,10,4,31,In stock,33.048,1024.488,124
+P115,Camp Midnight,History,17.08,16,4,26,In stock,14.347199999999999,373.0272,104
+P116,Call the Nurse: True Stories of a Country Nurse on a Scottish Isle,Romance,29.14,14,5,330,In stock,25.0604,8269.932,1650
+P117,Burning,Fiction,28.81,23,3,333,In stock,22.183699999999998,7387.1721,999
+P118,Bossypants,Romance,49.46,24,2,220,In stock,37.589600000000004,8269.712000000001,440
+P119,"Bitch Planet, Vol. 1: Extraordinary Machine (Bitch Planet (Collected Editions))",Science,37.92,23,2,216,In stock,29.1984,6306.8544,432
+P120,"Avatar: The Last Airbender: Smoke and Shadow, Part 3 (Smoke and Shadow #3)",Romance,28.09,30,2,264,In stock,19.663,5191.032,528
+P121,Algorithms to Live By: The Computer Science of Human Decisions,Science,30.81,15,1,310,In stock,26.188499999999998,8118.4349999999995,310
+P122,A World of Flavor: Your Gluten Free Passport,Fiction,42.95,14,1,211,In stock,36.937000000000005,7793.707000000001,211
+P123,"A Piece of Sky, a Grain of Rice: A Memoir in Four Meditations",Technology,56.76,18,5,320,In stock,46.5432,14893.824,1600
+P124,A Murder in Time,Fiction,16.64,5,1,355,In stock,15.808,5611.84,355
+P125,A Flight of Arrows (The Pathfinders #2),Romance,55.53,11,5,354,In stock,49.4217,17495.2818,1770
+P126,A Fierce and Subtle Poison,History,28.13,19,4,385,In stock,22.7853,8772.3405,1540
+P127,A Court of Thorns and Roses (A Court of Thorns and Roses #1),Romance,52.37,19,1,471,In stock,42.4197,19979.6787,471
+P128,(Un)Qualified: How God Uses Broken People to Do Big Things,Fiction,54.0,11,5,179,In stock,48.06,8602.74,895
+P129,You Are What You Love: The Spiritual Power of Habit,Fiction,21.87,19,4,168,In stock,17.7147,2976.0696000000003,672
+P130,"William Shakespeare's Star Wars: Verily, A New Hope (William Shakespeare's Star Wars #4)",Fiction,43.3,27,4,327,In stock,31.608999999999998,10336.143,1308
+P131,Tuesday Nights in 1980,Technology,21.04,16,2,105,In stock,17.6736,1855.728,210
+P132,Tracing Numbers on a Train,Technology,41.6,13,3,234,In stock,36.192,8468.928,702
+P133,Throne of Glass (Throne of Glass #1),History,35.07,24,3,108,In stock,26.6532,2878.5456,324
+P134,Thomas Jefferson and the Tripoli Pirates: The Forgotten War That Changed American History,Technology,59.64,20,1,462,In stock,47.712,22042.944000000003,462
+P135,Thirteen Reasons Why,Technology,52.72,9,1,345,In stock,47.9752,16551.444,345
+P136,The White Cat and the Monk: A Retelling of the Poem âPangur BÃ¡nâ,Fiction,58.08,7,4,417,In stock,54.014399999999995,22524.0048,1668
+P137,The Wedding Dress,History,24.12,7,1,352,In stock,22.4316,7895.9232,352
+P138,The Vacationers,Science,42.15,12,4,72,In stock,37.092,2670.624,288
+P139,The Third Wave: An Entrepreneurâs Vision of the Future,Technology,12.61,30,5,108,In stock,8.827,953.316,540
+P140,The Stranger,History,17.44,21,4,369,In stock,13.777600000000001,5083.9344,1476
+P141,The Shadow Hero (The Shadow Hero),History,33.14,27,1,113,In stock,24.1922,2733.7186,113
+P142,The Secret (The Secret #1),History,27.37,9,4,485,In stock,24.9067,12079.7495,1940
+P143,The Regional Office Is Under Attack!,Technology,51.36,14,5,104,In stock,44.1696,4593.6384,520
+P144,The Psychopath Test: A Journey Through the Madness Industry,History,36.0,12,2,148,In stock,31.68,4688.64,296
+P145,The Project,Science,10.65,6,1,225,In stock,10.011000000000001,2252.4750000000004,225
+P146,The Power of Now: A Guide to Spiritual Enlightenment,Romance,43.54,7,2,381,In stock,40.4922,15427.528199999999,762
+P147,The Omnivore's Dilemma: A Natural History of Four Meals,Science,38.21,25,2,149,In stock,28.6575,4269.9675,298
+P148,The Nerdy Nummies Cookbook: Sweet Treats for the Geek in All of Us,Science,37.34,18,5,105,In stock,30.6188,3214.974,525
+P149,The Murder of Roger Ackroyd (Hercule Poirot #4),Technology,44.1,27,4,188,In stock,32.193,6052.284,752
+P150,The Mistake (Off-Campus #2),History,43.29,15,3,172,In stock,36.7965,6328.9980000000005,516
+P151,The Matchmaker's Playbook (Wingmen Inc. #1),Fiction,55.85,21,1,192,In stock,44.1215,8471.328,192
+P152,The Love and Lemons Cookbook: An Apple-to-Zucchini Celebration of Impromptu Cooking,Technology,37.6,8,2,194,In stock,34.592,6710.848,388
+P153,The Long Shadow of Small Ghosts: Murder and Memory in an American City,Fiction,10.97,26,1,242,In stock,8.1178,1964.5076000000001,242
+P154,The Kite Runner,Science,41.82,27,4,142,In stock,30.528599999999997,4335.061199999999,568
+P155,The House by the Lake,Technology,36.95,28,1,109,In stock,26.604,2899.836,109
+P156,The Glittering Court (The Glittering Court #1),Fiction,44.28,15,1,320,In stock,37.638,12044.16,320
+P157,The Girl on the Train,Technology,55.02,15,2,471,In stock,46.767,22027.257,942
+P158,The Genius of Birds,Fiction,17.24,9,1,369,In stock,15.688399999999998,5789.0196,369
+P159,The Emerald Mystery,Science,23.15,11,2,484,In stock,20.603499999999997,9972.094,968
+P160,The Cookies & Cups Cookbook: 125+ sweet & savory recipes reminding you to Always Eat Dessert First,Science,41.25,10,1,306,In stock,37.125,11360.25,306
+P161,The Bridge to Consciousness: I'm Writing the Bridge Between Science and Our Old and New Beliefs.,History,32.0,5,3,378,In stock,30.4,11491.199999999999,1134
+P162,The Artist's Way: A Spiritual Path to Higher Creativity,Fiction,38.49,17,5,423,In stock,31.9467,13513.4541,2115
+P163,The Art of War,Romance,33.34,8,5,277,In stock,30.672800000000002,8496.365600000001,1385
+P164,The Argonauts,Science,10.93,29,2,158,In stock,7.7603,1226.1274,316
+P165,The 10% Entrepreneur: Live Your Startup Dream Without Quitting Your Day Job,Fiction,27.55,24,3,383,In stock,20.938000000000002,8019.254000000001,1149
+P166,Suddenly in Love (Lake Haven #1),Romance,55.99,20,2,154,In stock,44.792,6897.968,308
+P167,Something More Than This,History,16.24,22,4,60,In stock,12.6672,760.0319999999999,240
+P168,Soft Apocalypse,Romance,26.12,8,2,198,In stock,24.0304,4758.0192,396
+P169,So You've Been Publicly Shamed,Fiction,12.23,6,2,390,In stock,11.4962,4483.518,780
+P170,Shoe Dog: A Memoir by the Creator of NIKE,Technology,23.99,14,2,166,In stock,20.6314,3424.8124,332
+P171,"Shobu Samurai, Project Aryoku (#3)",Technology,29.06,10,3,307,In stock,26.154,8029.278,921
+P172,Secrets and Lace (Fatal Hearts #1),Fiction,20.27,29,1,74,In stock,14.3917,1064.9858,74
+P173,Scarlett Epstein Hates It Here,Technology,43.55,12,5,210,In stock,38.324,8048.04,1050
+P174,Romero and Juliet: A Tragic Tale of Love and Zombies,Technology,36.94,16,1,245,In stock,31.0296,7602.2519999999995,245
+P175,Redeeming Love,Science,20.47,20,5,407,In stock,16.375999999999998,6665.031999999999,2035
+P176,Poses for Artists Volume 1 - Dynamic and Sitting Poses: An Essential Reference for Figure Drawing and the Human Form,History,41.06,9,1,481,In stock,37.3646,17972.372600000002,481
+P177,Poems That Make Grown Women Cry,History,14.19,19,4,380,In stock,11.4939,4367.682,1520
+P178,"Nightingale, Sing",History,38.28,25,1,355,In stock,28.71,10192.050000000001,355
+P179,Night Sky with Exit Wounds,History,41.05,9,1,45,In stock,37.3555,1680.9975,45
+P180,Mrs. Houdini,Science,30.25,19,5,54,In stock,24.5025,1323.135,270
+P181,Modern Romance,Science,28.26,21,5,210,In stock,22.325400000000002,4688.334000000001,1050
+P182,Miss Peregrineâs Home for Peculiar Children (Miss Peregrineâs Peculiar Children #1),Romance,10.76,22,1,434,In stock,8.3928,3642.4752,434
+P183,Louisa: The Extraordinary Life of Mrs. Adams,Romance,16.85,17,2,436,In stock,13.985500000000002,6097.678000000001,872
+P184,Little Red,Technology,13.47,22,3,303,In stock,10.5066,3183.4998,909
+P185,Library of Souls (Miss Peregrineâs Peculiar Children #3),Science,48.56,16,5,247,In stock,40.790400000000005,10075.2288,1235
+P186,Large Print Heart of the Pride,Fiction,19.15,14,2,213,In stock,16.468999999999998,3507.8969999999995,426
+P187,I Had a Nice Time And Other Lies...: How to find love & sh*t like that,Technology,57.36,17,4,481,In stock,47.6088,22899.8328,1924
+P188,Hollow City (Miss Peregrineâs Peculiar Children #2),Fiction,42.98,21,1,382,In stock,33.9542,12970.5044,382
+P189,Grumbles,Romance,22.16,15,2,427,In stock,18.836,8042.972,854
+P190,Full Moon over Noahâs Ark: An Odyssey to Mount Ararat and Beyond,Science,49.43,7,4,302,In stock,45.9699,13882.909800000001,1208
+P191,Frostbite (Vampire Academy #2),Romance,29.99,26,5,177,In stock,22.1926,3928.0901999999996,885
+P192,Follow You Home,History,21.36,15,1,101,In stock,18.156,1833.7559999999999,101
+P193,First Steps for New Christians (Print Edition),History,29.0,30,1,265,In stock,20.3,5379.5,265
+P194,Finders Keepers (Bill Hodges Trilogy #2),Science,53.53,30,5,286,In stock,37.471000000000004,10716.706000000002,1430
+P195,"Fables, Vol. 1: Legends in Exile (Fables #1)",History,41.62,28,4,456,In stock,29.9664,13664.6784,1824
+P196,Eureka Trivia 6.0,History,54.59,13,4,355,In stock,47.493300000000005,16860.1215,1420
+P197,Drive: The Surprising Truth About What Motivates Us,Technology,34.95,17,4,451,In stock,29.0085,13082.8335,1804
+P198,Done Rubbed Out (Reightman & Bailey #1),Romance,37.72,28,5,342,In stock,27.1584,9288.1728,1710
+P199,Doing It Over (Most Likely To #1),Romance,35.61,12,3,62,In stock,31.3368,1942.8816,186
+P200,"Deliciously Ella Every Day: Quick and Easy Recipes for Gluten-Free Snacks, Packed Lunches, and Simple Meals",Science,42.16,5,3,51,In stock,40.052,2042.652,153
+P201,Dark Notes,Technology,19.19,16,5,137,In stock,16.119600000000002,2208.3852,685
+P202,"Daring Greatly: How the Courage to Be Vulnerable Transforms the Way We Live, Love, Parent, and Lead",Romance,19.43,8,3,163,In stock,17.8756,2913.7227999999996,489
+P203,Close to You,History,49.46,13,4,37,In stock,43.0302,1592.1174,148
+P204,Chasing Heaven: What Dying Taught Me About Living,Romance,37.8,10,2,108,In stock,34.019999999999996,3674.1599999999994,216
+P205,Big Magic: Creative Living Beyond Fear,Science,30.8,25,3,55,In stock,23.1,1270.5,165
+P206,Becoming Wise: An Inquiry into the Mystery and Art of Living,Romance,27.43,13,2,185,In stock,23.8641,4414.8585,370
+P207,Beauty Restored (Riley Family Legacy Novellas #3),Technology,11.11,17,2,128,In stock,9.2213,1180.3264,256
+P208,Batman: The Long Halloween (Batman),Romance,36.5,22,2,366,In stock,28.47,10420.02,732
+P209,Batman: The Dark Knight Returns (Batman),Science,15.38,7,5,99,In stock,14.3034,1416.0366,495
+P210,Ayumi's Violin,Fiction,15.48,9,2,97,In stock,14.0868,1366.4196,194
+P211,Anonymous,History,46.82,12,4,81,In stock,41.2016,3337.3296,324
+P212,Amy Meets the Saints and Sages,Romance,18.46,30,3,32,In stock,12.922,413.504,96
+P213,Amid the Chaos,Romance,36.58,20,1,497,In stock,29.264,14544.208,497
+P214,Amatus,Fiction,50.54,18,5,170,In stock,41.4428,7045.276,850
+P215,Agnostic: A Spirited Manifesto,History,12.51,8,5,200,In stock,11.5092,2301.84,1000
+P216,Zealot: The Life and Times of Jesus of Nazareth,Romance,24.7,18,3,456,In stock,20.253999999999998,9235.823999999999,1368
+P217,You (You #1),Technology,43.61,20,5,148,In stock,34.888,5163.424,740
+P218,"Wonder Woman: Earth One, Volume One (Wonder Woman: Earth One #1)",Technology,37.34,26,4,423,In stock,27.631600000000002,11688.1668,1692
+P219,Wild Swans,Romance,14.36,16,2,355,In stock,12.0624,4282.152,710
+P220,Why the Right Went Wrong: Conservatism--From Goldwater to the Tea Party and Beyond,Romance,52.65,7,4,403,In stock,48.9645,19732.6935,1612
+P221,Whole Lotta Creativity Going On: 60 Fun and Unusual Exercises to Awaken and Strengthen Your Creativity,Fiction,38.2,15,4,309,In stock,32.47,10033.23,1236
+P222,What's It Like in Space?: Stories from Astronauts Who've Been There,Romance,19.6,26,2,256,In stock,14.504000000000001,3713.0240000000003,512
+P223,"We Are Robin, Vol. 1: The Vigilante Business (We Are Robin #1)",Science,53.9,27,1,90,In stock,39.347,3541.23,90
+P224,Walt Disney's Alice in Wonderland,History,12.96,15,5,486,In stock,11.016000000000002,5353.776000000001,2430
+P225,V for Vendetta (V for Vendetta Complete),History,37.1,29,4,264,In stock,26.341,6954.024,1056
+P226,Until Friday Night (The Field Party #1),Fiction,46.31,20,2,60,In stock,37.048,2222.88,120
+P227,"Unbroken: A World War II Story of Survival, Resilience, and Redemption",Romance,45.95,6,2,328,In stock,43.193000000000005,14167.304000000002,656
+P228,Twenty Yawns,Science,22.08,29,2,146,In stock,15.6768,2288.8128,292
+P229,Through the Woods,Fiction,25.38,29,2,240,In stock,18.0198,4324.752,480
+P230,This Is Where It Ends,History,27.12,22,2,336,In stock,21.1536,7107.609600000001,672
+P231,The Year of Magical Thinking,History,43.04,24,2,465,In stock,32.7104,15210.336,930
+P232,The Wright Brothers,Technology,56.8,15,4,100,In stock,48.28,4828.0,400
+P233,The White Queen (The Cousins' War #1),History,25.91,13,5,102,In stock,22.5417,2299.2534,510
+P234,The Wedding Pact (The O'Malleys #2),Fiction,32.61,25,3,80,In stock,24.4575,1956.6,240
+P235,The Time Keeper,Science,27.88,25,5,231,In stock,20.91,4830.21,1155
+P236,The Testament of Mary,Romance,52.67,6,4,52,In stock,49.5098,2574.5096,208
+P237,The Star-Touched Queen,Romance,46.02,29,5,280,In stock,32.6742,9148.776,1400
+P238,The Songs of the Gods,Fiction,44.48,15,5,277,In stock,37.808,10472.816,1385
+P239,The Song of Achilles,Science,37.4,6,5,432,In stock,35.156,15187.392,2160
+P240,The Rosie Project (Don Tillman #1),Technology,54.04,17,1,494,In stock,44.8532,22157.4808,494
+P241,The Power of Habit: Why We Do What We Do in Life and Business,Science,16.88,5,3,418,In stock,16.035999999999998,6703.047999999999,1254
+P242,The Marriage of Opposites,Science,28.08,10,4,324,In stock,25.272,8188.128,1296
+P243,The Lucifer Effect: Understanding How Good People Turn Evil,Technology,10.4,24,1,437,In stock,7.904,3454.048,437
+P244,The Long Haul (Diary of a Wimpy Kid #9),Science,44.07,5,1,193,In stock,41.8665,8080.2345000000005,193
+P245,The Loney,Fiction,23.4,21,1,342,In stock,18.485999999999997,6322.211999999999,342
+P246,The Literature Book (Big Ideas Simply Explained),Romance,17.43,12,3,444,In stock,15.3384,6810.2496,1332
+P247,The Last Mile (Amos Decker #2),Romance,54.21,8,2,152,In stock,49.8732,7580.7264,304
+P248,The Immortal Life of Henrietta Lacks,History,40.67,15,2,176,In stock,34.569500000000005,6084.232000000001,352
+P249,The Hidden Oracle (The Trials of Apollo #1),Science,52.26,10,2,454,In stock,47.034,21353.435999999998,908
+P250,The Help Yourself Cookbook for Kids: 60 Easy Plant-Based Recipes Kids Can Make to Stay Healthy and Save the Earth,Fiction,28.77,19,3,268,In stock,23.3037,6245.3916,804
+P251,The Guilty (Will Robie #4),Science,13.82,15,2,453,In stock,11.747,5321.391,906
+P252,The First Hostage (J.B. Collins #2),Science,25.85,9,3,338,In stock,23.523500000000002,7950.943000000001,1014
+P253,The Dovekeepers,Romance,48.78,14,1,347,In stock,41.9508,14556.9276,347
+P254,The Darkest Lie,Romance,35.35,14,5,121,In stock,30.401,3678.521,605
+P255,The Bane Chronicles (The Bane Chronicles #1-11),Technology,44.73,25,4,472,In stock,33.5475,15834.42,1888
+P256,The Bad-Ass Librarians of Timbuktu: And Their Race to Save the Worldâs Most Precious Manuscripts,Technology,15.77,12,1,319,In stock,13.8776,4426.9544,319
+P257,The 14th Colony (Cotton Malone #11),Technology,39.24,20,1,366,In stock,31.392000000000003,11489.472000000002,366
+P258,That Darkness (Gardiner and Renner #1),Romance,13.92,15,1,389,In stock,11.832,4602.648,389
+P259,Tastes Like Fear (DI Marnie Rome #3),Technology,10.69,15,1,351,In stock,9.0865,3189.3614999999995,351
+P260,Take Me with You,Science,45.21,12,3,180,In stock,39.784800000000004,7161.264000000001,540
+P261,Swell: A Year of Waves,Fiction,45.58,20,1,365,In stock,36.464,13309.359999999999,365
+P262,Superman Vol. 1: Before Truth (Superman by Gene Luen Yang #1),Fiction,11.89,7,5,386,In stock,11.0577,4268.2722,1930
+P263,Still Life with Bread Crumbs,History,26.41,21,3,434,In stock,20.8639,9054.9326,1302
+P264,Steve Jobs,Technology,39.5,20,5,197,In stock,31.6,6225.200000000001,985
+P265,Sorting the Beef from the Bull: The Science of Food Fraud Forensics,Technology,44.74,23,4,281,In stock,34.4498,9680.393800000002,1124
+P266,Someone Like You (The Harrisons #2),Fiction,52.79,27,5,61,In stock,38.536699999999996,2350.7387,305
+P267,"So Cute It Hurts!!, Vol. 6 (So Cute It Hurts!! #6)",Fiction,35.43,10,4,272,In stock,31.887,8673.264,1088
+P268,Shtum,Science,55.84,7,4,444,In stock,51.931200000000004,23057.452800000003,1776
+P269,See America: A Celebration of Our National Parks & Treasured Sites,History,48.87,9,3,119,In stock,44.4717,5292.1323,357
+P270,salt.,Technology,46.78,30,4,38,In stock,32.746,1244.3480000000002,152
+P271,Robin War,Fiction,47.82,16,3,170,In stock,40.1688,6828.696,510
+P272,"Red Hood/Arsenal, Vol. 1: Open for Business (Red Hood/Arsenal #1)",Romance,25.48,8,2,133,In stock,23.4416,3117.7328,266
+P273,Rain Fish,Science,23.57,24,3,450,In stock,17.9132,8060.94,1350
+P274,"Quarter Life Poetry: Poems for the Young, Broke and Hangry",Technology,50.89,5,5,483,In stock,48.3455,23350.876500000002,2415
+P275,Pet Sematary,Fiction,10.56,17,3,472,In stock,8.764800000000001,4136.985600000001,1416
+P276,"Overload: How to Unplug, Unwind, and Unleash Yourself from the Pressure of Stress",Technology,52.15,21,3,157,In stock,41.198499999999996,6468.164499999999,471
+P277,Once Was a Time,History,18.28,20,2,253,In stock,14.624,3699.8720000000003,506
+P278,Old School (Diary of a Wimpy Kid #10),Technology,11.83,21,5,191,In stock,9.3457,1785.0287,955
+P279,No Dream Is Too High: Life Lessons From a Man Who Walked on the Moon,History,21.95,5,2,262,In stock,20.8525,5463.355,524
+P280,"Naruto (3-in-1 Edition), Vol. 14: Includes Vols. 40, 41 & 42 (Naruto: Omnibus #14)",Science,38.39,24,2,115,In stock,29.1764,3355.286,230
+P281,My Name Is Lucy Barton,Romance,41.56,8,1,474,In stock,38.2352,18123.4848,474
+P282,My Mrs. Brown,History,24.48,25,3,100,In stock,18.36,1836.0,300
+P283,My Kind of Crazy,Technology,40.36,12,1,377,In stock,35.5168,13389.833600000002,377
+P284,Mr. Mercedes (Bill Hodges Trilogy #1),History,28.9,15,1,470,In stock,24.564999999999998,11545.55,470
+P285,More Than Music (Chasing the Dream #1),Science,37.61,19,2,281,In stock,30.4641,8560.4121,562
+P286,Made to Stick: Why Some Ideas Survive and Others Die,Technology,38.85,23,5,196,In stock,29.9145,5863.242,980
+P287,Luis Paints the World,Romance,53.95,20,3,107,In stock,43.160000000000004,4618.120000000001,321
+P288,Luckiest Girl Alive,History,49.83,12,3,212,In stock,43.8504,9296.2848,636
+P289,Lowriders to the Center of the Earth (Lowriders in Space #2),History,51.51,6,2,238,In stock,48.419399999999996,11523.8172,476
+P290,Love Is a Mix Tape (Music #1),Fiction,18.03,9,1,432,In stock,16.4073,7087.9536,432
+P291,Looking for Lovely: Collecting the Moments that Matter,History,29.14,12,5,97,In stock,25.6432,2487.3904,485
+P292,"Living Leadership by Insight: A Good Leader Achieves, a Great Leader Builds Monuments",Science,46.91,10,4,342,In stock,42.218999999999994,14438.897999999997,1368
+P293,Let It Out: A Journey Through Journaling,Romance,26.79,12,5,369,In stock,23.5752,8699.2488,1845
+P294,Lady Midnight (The Dark Artifices #1),Science,16.28,25,5,206,In stock,12.21,2515.26,1030
+P295,"It's All Easy: Healthy, Delicious Weeknight Meals in under 30 Minutes",History,19.55,10,1,166,In stock,17.595,2920.77,166
+P296,Island of Dragons (Unwanteds #7),Science,29.65,18,1,145,In stock,24.313,3525.3849999999998,145
+P297,I Know What I'm Doing -- and Other Lies I Tell Myself: Dispatches from a Life Under Construction,Technology,25.98,5,4,118,In stock,24.681,2912.358,472
+P298,I Am Pilgrim (Pilgrim #1),Science,10.6,6,4,267,In stock,9.964,2660.388,1068
+P299,"Hyperbole and a Half: Unfortunate Situations, Flawed Coping Mechanisms, Mayhem, and Other Things That Happened",History,14.75,24,5,448,In stock,11.21,5022.08,2240
+P300,"Hush, Hush (Hush, Hush #1)",Romance,47.02,8,3,48,In stock,43.2584,2076.4032,144
+P301,Hold Your Breath (Search and Rescue #1),Romance,28.82,25,1,233,In stock,21.615000000000002,5036.295,233
+P302,Hamilton: The Revolution,Technology,58.79,29,3,60,In stock,41.740899999999996,2504.4539999999997,180
+P303,Greek Mythic History,Science,10.23,25,5,391,In stock,7.6725,2999.9475,1955
+P304,God: The Most Unpleasant Character in All Fiction,Technology,30.03,27,5,307,In stock,21.9219,6730.0233,1535
+P305,Glory over Everything: Beyond The Kitchen House,Science,45.84,18,3,345,In stock,37.588800000000006,12968.136000000002,1035
+P306,Feathers: Displays of Brilliant Plumage,Technology,49.05,12,3,309,In stock,43.164,13337.676000000001,927
+P307,"Far & Away: Places on the Brink of Change: Seven Continents, Twenty-Five Years",Technology,15.06,8,4,185,In stock,13.8552,2563.212,740
+P308,Every Last Word,Science,46.47,26,3,207,In stock,34.3878,7118.2746,621
+P309,Eligible (The Austen Project #4),History,27.09,25,3,363,In stock,20.3175,7375.2525,1089
+P310,El Deafo,History,57.62,6,5,137,In stock,54.1628,7420.303599999999,685
+P311,Eight Hundred Grapes,History,14.39,8,4,495,In stock,13.238800000000001,6553.206000000001,1980
+P312,"Eaternity: More than 150 Deliciously Easy Vegan Recipes for a Long, Healthy, Satisfied, Joyful Life",Science,51.75,18,5,384,In stock,42.435,16295.04,1920
+P313,"Eat Fat, Get Thin",Science,54.07,8,2,118,In stock,49.7444,5869.839199999999,236
+P314,Don't Get Caught,Romance,55.35,18,1,467,In stock,45.387,21195.729,467
+P315,Doctor Sleep (The Shining #2),Technology,40.12,28,2,247,In stock,28.8864,7134.940799999999,494
+P316,Demigods & Magicians: Percy and Annabeth Meet the Kanes (Percy Jackson & Kane Chronicles Crossover #1-3),History,37.51,11,5,331,In stock,33.3839,11050.070899999999,1655
+P317,Dear Mr. Knightley,Fiction,11.21,22,5,159,In stock,8.7438,1390.2642,795
+P318,Daily Fantasy Sports,Romance,36.58,14,1,239,In stock,31.458799999999997,7518.653199999999,239
+P319,Crazy Love: Overwhelmed by a Relentless God,Romance,47.72,15,2,363,In stock,40.562,14724.006,726
+P320,Cometh the Hour (The Clifton Chronicles #6),Technology,25.01,6,3,206,In stock,23.509400000000003,4842.9364000000005,618
+P321,Code Name Verity (Code Name Verity #1),History,22.13,11,4,270,In stock,19.6957,5317.839,1080
+P322,Clockwork Angel (The Infernal Devices #1),Technology,44.14,20,1,473,In stock,35.312,16702.575999999997,473
+P323,City of Glass (The Mortal Instruments #3),Romance,56.02,26,4,389,In stock,41.454800000000006,16125.917200000002,1556
+P324,City of Fallen Angels (The Mortal Instruments #4),Science,11.23,8,4,440,In stock,10.3316,4545.9039999999995,1760
+P325,City of Bones (The Mortal Instruments #1),History,43.28,12,1,70,In stock,38.0864,2666.048,70
+P326,City of Ashes (The Mortal Instruments #2),Romance,47.27,19,1,164,In stock,38.288700000000006,6279.346800000001,164
+P327,Cell,History,20.29,12,4,339,In stock,17.8552,6052.9128,1356
+P328,Catching Jordan (Hundred Oaks),Fiction,50.83,23,3,13,In stock,39.1391,508.8083,39
+P329,"Carry On, Warrior: Thoughts on Life Unarmed",Fiction,31.85,23,3,405,In stock,24.5245,9932.4225,1215
+P330,Carrie,Technology,46.23,21,2,14,In stock,36.521699999999996,511.3037999999999,28
+P331,Buying In: The Secret Dialogue Between What We Buy and Who We Are,Technology,37.8,10,4,438,In stock,34.019999999999996,14900.759999999998,1752
+P332,Brain on Fire: My Month of Madness,Science,49.32,30,5,364,In stock,34.524,12566.736,1820
+P333,Batman: Europa,Science,32.01,23,2,126,In stock,24.6477,3105.6102,252
+P334,Barefoot Contessa Back to Basics,Science,28.01,28,1,249,In stock,20.1672,5021.6328,249
+P335,Barefoot Contessa at Home: Everyday Recipes You'll Make Over and Over Again,Science,50.62,5,5,164,In stock,48.089,7886.596,820
+P336,Balloon Animals,Science,17.03,27,3,498,In stock,12.4319,6191.086200000001,1494
+P337,Art Ops Vol. 1,Science,48.8,24,3,473,In stock,37.088,17542.624,1419
+P338,Aristotle and Dante Discover the Secrets of the Universe (Aristotle and Dante Discover the Secrets of the Universe #1),Fiction,58.14,23,4,115,In stock,44.7678,5148.2970000000005,460
+P339,Angels Walking (Angels Walking #1),Romance,34.2,17,2,108,In stock,28.386000000000003,3065.688,216
+P340,Angels & Demons (Robert Langdon #1),Technology,51.48,17,3,313,In stock,42.72839999999999,13373.989199999998,939
+P341,All the Light We Cannot See,Romance,29.87,18,5,430,In stock,24.4934,10532.162,2150
+P342,"Adulthood Is a Myth: A ""Sarah's Scribbles"" Collection",Science,10.9,6,2,328,In stock,10.246,3360.688,656
+P343,Abstract City,Romance,56.37,19,5,84,In stock,45.6597,3835.4148,420
+P344,A Time of Torment (Charlie Parker #14),Science,48.35,5,5,384,In stock,45.932500000000005,17638.08,1920
+P345,A Study in Scarlet (Sherlock Holmes #1),Science,16.73,20,2,467,In stock,13.384,6250.328,934
+P346,"A Series of Catastrophes and Miracles: A True Story of Love, Science, and Cancer",History,56.48,22,2,288,In stock,44.0544,12687.6672,576
+P347,A People's History of the United States,History,40.79,8,2,211,In stock,37.5268,7918.1548,422
+P348,A Man Called Ove,Fiction,39.72,21,1,285,In stock,31.3788,8942.957999999999,285
+P349,A Distant Mirror: The Calamitous 14th Century,History,14.58,14,3,34,In stock,12.5388,426.3192,102
+P350,A Brush of Wings (Angels Walking #3),Technology,55.51,8,1,300,In stock,51.069199999999995,15320.759999999998,300
+P351,1491: New Revelations of the Americas Before Columbus,Technology,21.8,7,3,221,In stock,20.274,4480.554,663
+P352,"The Three Searches, Meaning, and the Story",Fiction,13.33,12,3,203,In stock,11.7304,2381.2711999999997,609
+P353,Searching for Meaning in Gailana,Romance,38.73,18,1,374,In stock,31.758599999999998,11877.7164,374
+P354,Rook,Romance,37.86,15,4,435,In stock,32.181,13998.734999999999,1740
+P355,My Kitchen Year: 136 Recipes That Saved My Life,Fiction,11.53,23,2,338,In stock,8.8781,3000.7978,676
+P356,13 Hours: The Inside Account of What Really Happened In Benghazi,History,27.06,12,1,449,In stock,23.8128,10691.9472,449
+P357,Will You Won't You Want Me?,Fiction,13.86,16,3,488,In stock,11.642399999999999,5681.4911999999995,1464
+P358,Tipping Point for Planet Earth: How Close Are We to the Edge?,Romance,37.55,16,1,90,In stock,31.541999999999998,2838.7799999999997,90
+P359,The Star-Touched Queen,Technology,32.3,22,5,120,In stock,25.194,3023.2799999999997,600
+P360,The Silent Sister (Riley MacPherson #1),Romance,46.29,15,5,165,In stock,39.3465,6492.1725,825
+P361,The Midnight Watch: A Novel of the Titanic and the Californian,Technology,26.2,21,1,281,In stock,20.698,5816.138,281
+P362,The Lonely City: Adventures in the Art of Being Alone,History,33.26,21,2,443,In stock,26.275399999999998,11640.002199999999,886
+P363,The Gray Rhino: How to Recognize and Act on the Obvious Dangers We Ignore,Technology,59.15,12,4,130,In stock,52.052,6766.76,520
+P364,The Golden Condom: And Other Essays on Love Lost and Found,History,39.43,18,1,257,In stock,32.3326,8309.4782,257
+P365,The Epidemic (The Program 0.6),Romance,14.44,6,5,28,In stock,13.573599999999999,380.0608,140
+P366,The Dinner Party,Romance,56.54,7,2,112,In stock,52.5822,5889.2064,224
+P367,The Diary of a Young Girl,Fiction,59.9,13,3,177,In stock,52.113,9224.001,531
+P368,The Children,Romance,11.88,13,3,134,In stock,10.335600000000001,1384.9704000000002,402
+P369,Stars Above (The Lunar Chronicles #4.5),Fiction,48.05,25,2,189,In stock,36.037499999999994,6811.087499999999,378
+P370,Snatched: How A Drug Queen Went Undercover for the DEA and Was Kidnapped By Colombian Guerillas,Romance,21.21,19,3,333,In stock,17.1801,5720.9733,999
+P371,Raspberry Pi Electronics Projects for the Evil Genius,Romance,49.67,20,4,178,In stock,39.736000000000004,7073.008000000001,712
+P372,Quench Your Own Thirst: Business Lessons Learned Over a Beer or Two,Fiction,43.14,25,1,210,In stock,32.355000000000004,6794.550000000001,210
+P373,Psycho: Sanitarium (Psycho #1.5),Fiction,36.97,10,5,223,In stock,33.272999999999996,7419.878999999999,1115
+P374,Poisonous (Max Revere Novels #3),History,26.8,9,3,401,In stock,24.388,9779.588000000002,1203
+P375,One with You (Crossfire #5),Romance,15.71,16,4,343,In stock,13.1964,4526.3652,1372
+P376,No Love Allowed (Dodge Cove #1),Science,54.65,18,4,417,In stock,44.813,18687.021,1668
+P377,Murder at the 42nd Street Library (Raymond Ambler #1),Technology,54.36,27,4,452,In stock,39.6828,17936.6256,1808
+P378,Most Wanted,Romance,35.28,6,3,477,In stock,33.1632,15818.846400000002,1431
+P379,"Love, Lies and Spies",Romance,20.55,6,2,469,In stock,19.317,9059.673,938
+P380,How to Speak Golf: An Illustrated Guide to Links Lingo,Romance,58.32,23,5,17,In stock,44.906400000000005,763.4088,85
+P381,Hide Away (Eve Duncan #20),Fiction,11.84,19,1,457,In stock,9.590399999999999,4382.8128,457
+P382,Furiously Happy: A Funny Book About Horrible Things,Romance,41.46,16,4,247,In stock,34.8264,8602.1208,988
+P383,Everyday Italian: 125 Simple and Delicious Recipes,History,20.1,26,5,142,In stock,14.874000000000002,2112.108,710
+P384,Equal Is Unfair: America's Misguided Fight Against Income Inequality,Science,56.86,5,1,38,In stock,54.016999999999996,2052.6459999999997,38
+P385,Eleanor & Park,Romance,56.51,29,5,324,In stock,40.1221,12999.5604,1620
+P386,Dirty (Dive Bar #1),Fiction,40.83,8,4,283,In stock,37.5636,10630.4988,1132
+P387,Can You Keep a Secret? (Fear Street Relaunch #4),History,48.64,7,1,32,In stock,45.2352,1447.5264,32
+P388,Boar Island (Anna Pigeon #19),History,59.48,5,3,65,In stock,56.506,3672.89,195
+P389,A Paris Apartment,Technology,39.01,29,4,428,In stock,27.6971,11854.3588,1712
+P390,"A la Mode: 120 Recipes in 60 Pairings: Pies, Tarts, Cakes, Crisps, and More Topped with Ice Cream, Gelato, Frozen Custard, and More",Technology,38.77,8,1,133,In stock,35.668400000000005,4743.8972,133
+P391,Troublemaker: Surviving Hollywood and Scientology,Science,48.39,14,2,14,In stock,41.6154,582.6156,28
+P392,The Widow,Technology,27.26,22,2,207,In stock,21.262800000000002,4401.399600000001,414
+P393,"The Sleep Revolution: Transforming Your Life, One Night at a Time",Romance,11.68,9,4,106,In stock,10.6288,1126.6528,424
+P394,The Improbability of Love,History,59.45,26,1,357,In stock,43.993,15705.501,357
+P395,The Art of Startup Fundraising,History,21.0,7,3,184,In stock,19.53,3593.5200000000004,552
+P396,Take Me Home Tonight (Rock Star Romance #3),Science,53.98,10,3,259,In stock,48.581999999999994,12582.737999999998,777
+P397,Sleeping Giants (Themis Files #1),History,48.74,10,1,67,In stock,43.866,2939.022,67
+P398,"Setting the World on Fire: The Brief, Astonishing Life of St. Catherine of Siena",Technology,21.15,16,2,226,In stock,17.766,4015.1159999999995,452
+P399,Playing with Fire,Science,13.71,30,3,486,In stock,9.597000000000001,4664.142000000001,1458
+P400,Off the Hook (Fishing for Trouble #1),Science,47.67,29,3,188,In stock,33.8457,6362.9916,564
+P401,Mothering Sunday,History,13.34,26,2,385,In stock,9.8716,3800.5660000000003,770
+P402,"Mother, Can You Not?",History,16.89,9,5,240,In stock,15.369900000000001,3688.7760000000003,1200
+P403,M Train,Science,27.18,7,1,111,In stock,25.2774,2805.7914,111
+P404,Lilac Girls,Technology,17.28,21,2,216,In stock,13.651200000000001,2948.6592,432
+P405,Lies and Other Acts of Love,Romance,45.14,7,1,463,In stock,41.9802,19436.8326,463
+P406,Lab Girl,Fiction,40.85,9,1,491,In stock,37.173500000000004,18252.188500000004,491
+P407,Keep Me Posted,History,20.46,6,4,251,In stock,19.232400000000002,4827.3324,1004
+P408,It Didn't Start with You: How Inherited Family Trauma Shapes Who We Are and How to End the Cycle,Technology,56.27,10,3,268,In stock,50.643,13572.324,804
+P409,Grey (Fifty Shades #4),Romance,48.49,28,4,119,In stock,34.912800000000004,4154.623200000001,476
+P410,"Exit, Pursued by a Bear",Romance,51.34,18,4,448,In stock,42.098800000000004,18860.262400000003,1792
+P411,Daredevils,Technology,16.34,18,3,271,In stock,13.3988,3631.0748,813
+P412,Cravings: Recipes for What You Want to Eat,History,20.5,22,3,364,In stock,15.99,5820.36,1092
+P413,Born for This: How to Find the Work You Were Meant to Do,Fiction,21.59,16,5,46,In stock,18.1356,834.2376,230
+P414,Arena,Romance,21.36,11,4,232,In stock,19.0104,4410.4128,928
+P415,Adultery,Fiction,20.88,13,5,124,In stock,18.165599999999998,2252.5343999999996,620
+P416,A Mother's Reckoning: Living in the Aftermath of Tragedy,Science,19.53,12,3,465,In stock,17.1864,7991.6759999999995,1395
+P417,A Gentleman's Position (Society of Gentlemen #3),Fiction,14.75,9,5,188,In stock,13.4225,2523.43,940
+P418,11/22/63,Fiction,48.48,24,3,448,In stock,36.8448,16506.4704,1344
+P419,"10% Happier: How I Tamed the Voice in My Head, Reduced Stress Without Losing My Edge, and Found Self-Help That Actually Works",Fiction,24.57,22,2,112,In stock,19.1646,2146.4352,224
+P420,10-Day Green Smoothie Cleanse: Lose Up to 15 Pounds in 10 Days!,Science,49.71,6,5,358,In stock,46.7274,16728.409200000002,1790
+P421,Without Shame,Fiction,48.27,11,5,364,In stock,42.960300000000004,15637.549200000001,1820
+P422,Watchmen,Fiction,58.05,9,4,39,In stock,52.8255,2060.1945,156
+P423,Unlimited Intuition Now,History,58.87,26,4,19,In stock,43.5638,827.7122,76
+P424,Underlying Notes,Science,11.82,9,2,67,In stock,10.7562,720.6654,134
+P425,The Shack,Science,28.03,5,1,124,In stock,26.628500000000003,3301.934,124
+P426,The New Brand You: Your New Image Makes the Sale for You,History,44.05,7,5,45,In stock,40.966499999999996,1843.4924999999998,225
+P427,"The Moosewood Cookbook: Recipes from Moosewood Restaurant, Ithaca, New York",Science,12.34,5,4,178,In stock,11.722999999999999,2086.694,712
+P428,The Flowers Lied,Technology,16.68,21,2,139,In stock,13.1772,1831.6308,278
+P429,"The Fabric of the Cosmos: Space, Time, and the Texture of Reality",Science,55.91,25,1,49,In stock,41.9325,2054.6924999999997,49
+P430,The Book of Mormon,Science,24.57,9,3,254,In stock,22.3587,5679.1098,762
+P431,The Art and Science of Low Carbohydrate Living,Technology,52.98,11,5,249,In stock,47.15219999999999,11740.897799999999,1245
+P432,The Alien Club,Fiction,54.4,11,1,383,In stock,48.416,18543.327999999998,383
+P433,Suzie Snowflake: One beautiful flake (a self-esteem story),Technology,54.81,25,5,255,In stock,41.1075,10482.4125,1275
+P434,Nap-a-Roo,History,25.08,8,1,24,In stock,23.0736,553.7664,24
+P435,"NaNo What Now? Finding your editing process, revising your NaNoWriMo book and building a writing career through publishing and beyond",Romance,10.41,10,4,452,In stock,9.369,4234.788,1808
+P436,Modern Day Fables,History,47.44,9,2,259,In stock,43.1704,11181.133600000001,518
+P437,If I Gave You God's Phone Number....: Searching for Spirituality in America,Technology,20.91,27,1,362,In stock,15.264299999999999,5525.6766,362
+P438,"Fruits Basket, Vol. 9 (Fruits Basket #9)",Technology,33.95,24,4,260,In stock,25.802,6708.5199999999995,1040
+P439,Dress Your Family in Corduroy and Denim,Fiction,43.68,7,3,442,In stock,40.6224,17955.1008,1326
+P440,Don't Forget Steven,Science,33.23,7,1,255,In stock,30.903899999999997,7880.494499999999,255
+P441,Chernobyl 01:23:40: The Incredible True Story of the World's Worst Nuclear Disaster,Romance,35.92,18,2,126,In stock,29.4544,3711.2544,252
+P442,Art and Fear: Observations on the Perils (and Rewards) of Artmaking,Fiction,48.63,13,4,74,In stock,42.3081,3130.7994000000003,296
+P443,A Shard of Ice (The Black Symphony Saga #1),History,56.63,26,3,61,In stock,41.9062,2556.2781999999997,183
+P444,A Hero's Curse (The Unseen Chronicles #1),Science,50.49,23,3,275,In stock,38.877300000000005,10691.257500000002,825
+P445,23 Degrees South: A Tropical Tale of Changing Whether...,Romance,35.79,23,2,201,In stock,27.5583,5539.2182999999995,402
+P446,"Zero to One: Notes on Startups, or How to Build the Future",Romance,34.06,20,3,320,In stock,27.248,8719.36,960
+P447,Why Not Me?,Technology,17.76,22,1,333,In stock,13.852800000000002,4612.982400000001,333
+P448,When Breath Becomes Air,Fiction,39.36,18,2,53,In stock,32.2752,1710.5855999999999,106
+P449,Vagabonding: An Uncommon Guide to the Art of Long-Term World Travel,Science,36.94,18,2,245,In stock,30.290799999999997,7421.245999999999,490
+P450,The Unlikely Pilgrimage of Harold Fry (Harold Fry #1),Fiction,43.62,18,5,29,In stock,35.7684,1037.2836,145
+P451,The New Drawing on the Right Side of the Brain,History,43.02,9,3,325,In stock,39.1482,12723.165,975
+P452,"The Midnight Assassin: Panic, Scandal, and the Hunt for America's First Serial Killer",Romance,28.45,17,4,202,In stock,23.6135,4769.927,808
+P453,The Martian (The Martian #1),History,41.39,28,2,340,In stock,29.800800000000002,10132.272,680
+P454,The High Mountains of Portugal,Fiction,51.15,18,1,386,In stock,41.943,16189.998,386
+P455,The Grownup,Fiction,35.88,23,1,80,In stock,27.6276,2210.208,80
+P456,The E-Myth Revisited: Why Most Small Businesses Don't Work and What to Do About It,Technology,36.91,12,1,433,In stock,32.480799999999995,14064.186399999999,433
+P457,South of Sunshine,Fiction,28.93,19,1,101,In stock,23.4333,2366.7633,101
+P458,Smarter Faster Better: The Secrets of Being Productive in Life and Business,History,38.89,24,5,29,In stock,29.5564,857.1356,145
+P459,Silence in the Dark (Logan Point #4),History,58.33,8,3,166,In stock,53.6636,8908.1576,498
+P460,Shadows of the Past (Logan Point #1),Science,39.67,25,5,36,In stock,29.7525,1071.0900000000001,180
+P461,Roller Girl,Romance,14.1,29,5,230,In stock,10.011,2302.5299999999997,1150
+P462,Rising Strong,Romance,21.82,8,3,331,In stock,20.0744,6644.6264,993
+P463,Proofs of God: Classical Arguments from Tertullian to Barth,Fiction,54.21,11,1,488,In stock,48.2469,23544.4872,488
+P464,Please Kill Me: The Uncensored Oral History of Punk,Romance,31.19,20,4,259,In stock,24.952,6462.568,1036
+P465,Out of Print: City Lights Spotlight No. 14,Fiction,53.64,7,5,55,In stock,49.8852,2743.6859999999997,275
+P466,My Life Next Door (My Life Next Door ),Science,36.39,17,5,225,In stock,30.2037,6795.8325,1125
+P467,Miller's Valley,Romance,58.54,9,2,98,In stock,53.2714,5220.5972,196
+P468,Man's Search for Meaning,Technology,29.48,5,3,232,In stock,28.006,6497.392,696
+P469,"Love That Boy: What Two Presidents, Eight Road Trips, and My Son Taught Me About a Parent's Expectations",Technology,25.06,19,2,223,In stock,20.2986,4526.5878,446
+P470,Living Forward: A Proven Plan to Stop Drifting and Get the Life You Want,Romance,12.55,30,3,176,In stock,8.785,1546.16,528
+P471,Les Fleurs du Mal,Romance,29.04,27,5,123,In stock,21.1992,2607.5016,615
+P472,Left Behind (Left Behind #1),Technology,40.72,26,2,346,In stock,30.132799999999996,10425.948799999998,692
+P473,Kill 'Em and Leave: Searching for James Brown and the American Soul,Fiction,45.05,30,5,345,In stock,31.534999999999997,10879.574999999999,1725
+P474,Kierkegaard: A Christian Missionary to Christians,Technology,47.13,9,1,179,In stock,42.8883,7677.005700000001,179
+P475,John Vassos: Industrial Design for Modern Life,Fiction,20.22,8,4,486,In stock,18.6024,9040.7664,1944
+P476,I'll Give You the Sun,History,56.48,8,1,350,In stock,51.9616,18186.559999999998,350
+P477,I Will Find You,Fiction,44.21,13,1,331,In stock,38.4627,12731.153699999999,331
+P478,Hystopia: A Novel,Romance,21.96,5,4,196,In stock,20.862000000000002,4088.952,784
+P479,Howl and Other Poems,Science,40.45,26,2,94,In stock,29.933,2813.7019999999998,188
+P480,History of Beauty,History,10.29,19,4,121,In stock,8.3349,1008.5228999999999,484
+P481,Heaven is for Real: A Little Boy's Astounding Story of His Trip to Heaven and Back,History,52.86,9,2,42,In stock,48.102599999999995,2020.3091999999997,84
+P482,Future Shock (Future Shock #1),Science,55.65,10,5,390,In stock,50.085,19533.15,1950
+P483,Ender's Game (The Ender Quintet #1),Romance,43.64,14,1,267,In stock,37.5304,10020.6168,267
+P484,Diary of a Citizen Scientist: Chasing Tiger Beetles and Other New Ways of Engaging the World,Fiction,28.41,28,1,146,In stock,20.455199999999998,2986.4592,146
+P485,Death by Leisure: A Cautionary Tale,History,37.51,9,4,428,In stock,34.1341,14609.394799999998,1712
+P486,Brilliant Beacons: A History of the American Lighthouse,History,11.45,8,3,229,In stock,10.533999999999999,2412.2859999999996,687
+P487,Brazen: The Courage to Find the You That's Been Hiding,History,19.22,5,2,53,In stock,18.259,967.727,106
+P488,Between the World and Me,Fiction,56.91,24,4,70,In stock,43.251599999999996,3027.6119999999996,280
+P489,Being Mortal: Medicine and What Matters in the End,Science,55.06,18,4,291,In stock,45.1492,13138.4172,1164
+P490,"A Murder Over a Girl: Justice, Gender, Junior High",History,13.2,14,3,54,In stock,11.352,613.008,162
+P491,32 Yolks,Technology,53.63,11,2,103,In stock,47.7307,4916.2621,206
+P492,"""Most Blessed of the Patriarchs"": Thomas Jefferson and the Empire of the Imagination",Fiction,44.48,17,5,389,In stock,36.9184,14361.257599999999,1945
+P493,You Are a Badass: How to Stop Doubting Your Greatness and Start Living an Awesome Life,Fiction,12.08,20,3,326,In stock,9.664,3150.464,978
+P494,Wildlife of New York: A Five-Borough Coloring Book,History,22.14,20,2,274,In stock,17.712,4853.088,548
+P495,What Happened on Beale Street (Secrets of the South Mysteries #2),History,25.37,15,5,326,In stock,21.564500000000002,7030.027000000001,1630
+P496,Unreasonable Hope: Finding Faith in the God Who Brings Purpose to Your Pain,Fiction,46.33,23,2,304,In stock,35.674099999999996,10844.926399999998,608
+P497,Under the Tuscan Sun,History,37.33,26,3,159,In stock,27.6242,4392.2478,477
+P498,Toddlers Are A**holes: It's Not Your Fault,Science,25.55,20,1,407,In stock,20.44,8319.08,407
+P499,The Year of Living Biblically: One Man's Humble Quest to Follow the Bible as Literally as Possible,Technology,34.72,14,1,393,In stock,29.859199999999998,11734.665599999998,393
+P500,The Whale,History,35.96,11,4,500,In stock,32.004400000000004,16002.200000000003,2000
+P501,The Story of Art,History,41.14,10,4,499,In stock,37.026,18475.974000000002,1996
+P502,The Origin of Species,Fiction,10.01,14,4,383,In stock,8.6086,3297.0937999999996,1532
+P503,The Great Gatsby,Science,36.05,11,4,243,In stock,32.0845,7796.5335,972
+P504,The Good Girl,History,49.03,17,3,346,In stock,40.694900000000004,14080.435400000002,1038
+P505,The Glass Castle,Romance,16.24,14,1,409,In stock,13.966399999999998,5712.257599999999,409
+P506,The Faith of Christopher Hitchens: The Restless Soul of the World's Most Notorious Atheist,Fiction,39.55,6,1,371,In stock,37.177,13792.667,371
+P507,The Drowning Girls,Technology,35.67,19,3,266,In stock,28.8927,7685.4582,798
+P508,The Constant Princess (The Tudor Court #1),Romance,16.62,13,3,13,In stock,14.4594,187.97220000000002,39
+P509,The Bourne Identity (Jason Bourne #1),Technology,42.78,17,4,33,In stock,35.507400000000004,1171.7442,132
+P510,The Bachelor Girl's Guide to Murder (Herringford and Watts Mysteries #1),Romance,52.3,6,5,489,In stock,49.162,24040.218,2445
+P511,The Art Book,Romance,32.34,19,2,65,In stock,26.195400000000003,1702.7010000000002,130
+P512,The 7 Habits of Highly Effective People: Powerful Lessons in Personal Change,Technology,33.17,6,4,49,In stock,31.1798,1527.8102,196
+P513,Team of Rivals: The Political Genius of Abraham Lincoln,History,20.12,10,5,429,In stock,18.108,7768.332,2145
+P514,Steal Like an Artist: 10 Things Nobody Told You About Being Creative,Science,20.9,13,2,174,In stock,18.183,3163.842,348
+P515,"Sit, Stay, Love",Romance,20.9,29,3,413,In stock,14.838999999999999,6128.507,1239
+P516,Sister Dear,History,40.2,19,4,82,In stock,32.562000000000005,2670.0840000000003,328
+P517,"Shrunken Treasures: Literary Classics, Short, Sweet, and Silly",Fiction,52.87,17,3,179,In stock,43.882099999999994,7854.895899999999,537
+P518,"Rich Dad, Poor Dad",Romance,51.74,8,1,442,In stock,47.6008,21039.5536,442
+P519,Raymie Nightingale,History,34.41,26,2,142,In stock,25.4634,3615.8028,284
+P520,Playing from the Heart,Fiction,32.38,6,1,94,In stock,30.4372,2861.0968000000003,94
+P521,Nightstruck: A Novel,Technology,50.35,22,4,237,In stock,39.273,9307.701000000001,948
+P522,"Naturally Lean: 125 Nourishing Gluten-Free, Plant-Based Recipes--All Under 300 Calories",Technology,11.38,18,5,77,In stock,9.331600000000002,718.5332000000001,385
+P523,Meternity,Technology,43.58,18,3,475,In stock,35.7356,16974.41,1425
+P524,Memoirs of a Geisha,History,49.67,20,3,404,In stock,39.736000000000004,16053.344000000001,1212
+P525,Like Never Before (Walker Family #2),History,28.77,7,2,408,In stock,26.7561,10916.4888,816
+P526,Life of Pi,Technology,13.22,10,4,233,In stock,11.898,2772.234,932
+P527,Leave This Song Behind: Teen Poetry at Its Best,Romance,51.17,6,5,364,In stock,48.0998,17508.3272,1820
+P528,King's Folly (The Kinsman Chronicles #1),History,39.61,26,5,186,In stock,29.3114,5451.9204,930
+P529,John Adams,Technology,57.43,19,4,373,In stock,46.518299999999996,17351.3259,1492
+P530,How to Cook Everything Vegetarian: Simple Meatless Recipes for Great Food (How to Cook Everything),Technology,46.01,9,4,34,In stock,41.869099999999996,1423.5493999999999,136
+P531,How to Be a Domestic Goddess: Baking and the Art of Comfort Cooking,History,28.25,25,2,64,In stock,21.1875,1356.0,128
+P532,Good in Bed (Cannie Shapiro #1),History,37.05,6,5,489,In stock,34.827,17030.403,2445
+P533,"Fruits Basket, Vol. 7 (Fruits Basket #7)",Science,19.57,9,1,355,In stock,17.8087,6322.088500000001,355
+P534,For the Love: Fighting for Grace in a World of Impossible Standards,Science,45.13,17,3,366,In stock,37.4579,13709.591400000001,1098
+P535,Finding God in the Ruins: How God Redeems Pain,History,46.64,12,2,220,In stock,41.0432,9029.503999999999,440
+P536,Every Heart a Doorway (Every Heart A Doorway #1),Romance,12.16,12,5,211,In stock,10.700800000000001,2257.8688,1055
+P537,Delivering the Truth (Quaker Midwife Mystery #1),Romance,20.89,14,4,137,In stock,17.9654,2461.2598,548
+P538,Counted With the Stars (Out from Egypt #1),Fiction,17.97,21,5,329,In stock,14.196299999999999,4670.5827,1645
+P539,"Chronicles, Vol. 1",Technology,52.6,11,2,60,In stock,46.814,2808.84,120
+P540,Blue Like Jazz: Nonreligious Thoughts on Christian Spirituality,Science,25.77,17,1,292,In stock,21.3891,6245.6172,292
+P541,Benjamin Franklin: An American Life,Fiction,48.19,29,3,275,In stock,34.2149,9409.0975,825
+P542,"At The Existentialist CafÃ©: Freedom, Being, and apricot cocktails with: Jean-Paul Sartre, Simone de Beauvoir, Albert Camus, Martin Heidegger, Edmund Husserl, Karl Jaspers, Maurice Merleau-Ponty and others",Technology,29.93,15,5,23,In stock,25.4405,585.1315,115
+P543,A Summer In Europe,Science,44.34,24,2,365,In stock,33.69840000000001,12299.916000000003,730
+P544,A Short History of Nearly Everything,History,52.4,15,5,383,In stock,44.54,17058.82,1915
+P545,A Gathering of Shadows (Shades of Magic #2),History,44.81,22,4,383,In stock,34.951800000000006,13386.539400000001,1532
+P546,The Sound Of Love,Romance,57.84,18,5,453,In stock,47.4288,21485.2464,2265
+P547,The Rise and Fall of the Third Reich: A History of Nazi Germany,Fiction,39.67,26,2,363,In stock,29.355800000000002,10656.155400000001,726
+P548,The Perks of Being a Wallflower,Science,55.02,16,3,242,In stock,46.216800000000006,11184.465600000001,726
+P549,The Mysterious Affair at Styles (Hercule Poirot #1),Romance,24.8,23,4,144,In stock,19.096,2749.824,576
+P550,The Man Who Mistook His Wife for a Hat and Other Clinical Tales,Technology,59.45,19,4,439,In stock,48.154500000000006,21139.825500000003,1756
+P551,The Makings of a Fatherless Child,Romance,31.58,11,2,250,In stock,28.106199999999998,7026.549999999999,500
+P552,The Joy of Cooking,Technology,43.27,18,4,284,In stock,35.4814,10076.7176,1136
+P553,The Invention of Wings,History,37.34,8,1,265,In stock,34.3528,9103.492,265
+P554,The Hobbit (Middle-Earth Universe),Science,17.8,27,5,65,In stock,12.994,844.61,325
+P555,The Great Railway Bazaar,History,30.54,14,1,244,In stock,26.2644,6408.513599999999,244
+P556,The Golden Compass (His Dark Materials #1),History,18.77,10,1,287,In stock,16.893,4848.291,287
+P557,The God Delusion,History,46.85,14,3,253,In stock,40.291000000000004,10193.623000000001,759
+P558,The Girl You Left Behind (The Girl You Left Behind #1),Fiction,15.79,11,1,310,In stock,14.053099999999999,4356.460999999999,310
+P559,The Fellowship of the Ring (The Lord of the Rings #1),Technology,10.27,21,2,289,In stock,8.113299999999999,2344.7436999999995,578
+P560,The Collected Poems of W.B. Yeats (The Collected Works of W.B. Yeats #1),Fiction,15.42,25,5,281,In stock,11.565,3249.765,1405
+P561,The Barefoot Contessa Cookbook,History,59.92,5,5,317,In stock,56.924,18044.908,1585
+P562,Tell the Wolves I'm Home,Fiction,50.96,10,2,479,In stock,45.864000000000004,21968.856000000003,958
+P563,Ship Leaves Harbor: Essays on Travel by a Recovering Journeyman,Science,30.6,14,3,375,In stock,26.316000000000003,9868.500000000002,1125
+P564,Pride and Prejudice,History,19.27,25,4,480,In stock,14.4525,6937.200000000001,1920
+P565,Musicophilia: Tales of Music and the Brain,History,46.58,29,1,277,In stock,33.071799999999996,9160.888599999998,277
+P566,Mere Christianity,Romance,48.51,14,3,320,In stock,41.718599999999995,13349.951999999997,960
+P567,Me Before You (Me Before You #1),Science,19.02,7,1,482,In stock,17.6886,8525.905200000001,482
+P568,In the Woods (Dublin Murder Squad #1),Fiction,38.38,26,2,42,In stock,28.401200000000003,1192.8504,84
+P569,In Cold Blood,Romance,49.98,23,4,294,In stock,38.4846,11314.4724,1176
+P570,How to Stop Worrying and Start Living,Romance,46.49,20,5,113,In stock,37.192,4202.696,565
+P571,Give It Back,Technology,18.32,6,2,267,In stock,17.2208,4597.9536,534
+P572,"Girl, Interrupted",Technology,42.14,14,3,341,In stock,36.2404,12357.9764,1023
+P573,Fun Home: A Family Tragicomic,Romance,56.59,22,4,325,In stock,44.14020000000001,14345.565000000002,1300
+P574,"Fruits Basket, Vol. 6 (Fruits Basket #6)",Technology,20.96,12,4,301,In stock,18.4448,5551.8848,1204
+P575,Deception Point,Romance,40.32,15,4,235,In stock,34.272,8053.92,940
+P576,"Death Note, Vol. 6: Give-and-Take (Death Note #6)",Fiction,36.39,22,3,455,In stock,28.3842,12914.811,1365
+P577,Catherine the Great: Portrait of a Woman,History,58.55,14,4,349,In stock,50.352999999999994,17573.196999999996,1396
+P578,Better Homes and Gardens New Cook Book,Romance,39.61,10,3,380,In stock,35.649,13546.62,1140
+P579,An Unquiet Mind: A Memoir of Moods and Madness,Technology,21.3,17,3,287,In stock,17.679000000000002,5073.8730000000005,861
+P580,A Year in Provence (Provence #1),History,56.88,22,4,412,In stock,44.3664,18278.9568,1648
+P581,World Without End (The Pillars of the Earth #2),Fiction,32.97,16,4,495,In stock,27.6948,13708.926,1980
+P582,"Will Grayson, Will Grayson (Will Grayson, Will Grayson)",Science,47.31,11,4,192,In stock,42.105900000000005,8084.332800000001,768
+P583,Why Save the Bankers?: And Other Essays on Our Economic and Political Crisis,Romance,48.67,22,2,19,In stock,37.9626,721.2894,38
+P584,Where She Went (If I Stay #2),Science,41.73,5,4,123,In stock,39.643499999999996,4876.1505,492
+P585,What If?: Serious Scientific Answers to Absurd Hypothetical Questions,Romance,53.68,15,4,18,In stock,45.628,821.304,72
+P586,Two Summers,Romance,14.64,29,1,179,In stock,10.394400000000001,1860.5976000000003,179
+P587,This Is Your Brain on Music: The Science of a Human Obsession,Romance,38.4,6,1,362,In stock,36.096,13066.751999999999,362
+P588,The Secret Garden,Romance,15.08,20,4,57,In stock,12.064,687.648,228
+P589,The Raven King (The Raven Cycle #4),Fiction,30.57,26,2,88,In stock,22.6218,1990.7184,176
+P590,The Raven Boys (The Raven Cycle #1),Fiction,57.74,21,4,156,In stock,45.6146,7115.877600000001,624
+P591,The Power Greens Cookbook: 140 Delicious Superfood Recipes,Technology,11.05,30,5,285,In stock,7.735000000000001,2204.4750000000004,1425
+P592,The Metamorphosis,Romance,28.58,9,1,449,In stock,26.0078,11677.502199999999,449
+P593,The Mathews Men: Seven Brothers and the War Against Hitler's U-boats,Science,42.91,25,5,226,In stock,32.1825,7273.244999999999,1130
+P594,The Little Paris Bookshop,Romance,24.73,5,3,49,In stock,23.4935,1151.1815000000001,147
+P595,The Hiding Place,Fiction,55.91,27,4,275,In stock,40.814299999999996,11223.932499999999,1100
+P596,The Grand Design,Fiction,13.76,11,3,105,In stock,12.2464,1285.8719999999998,315
+P597,The Firm,History,45.56,18,3,165,In stock,37.3592,6164.268,495
+P598,The Fault in Our Stars,History,47.22,30,1,341,In stock,33.054,11271.414,341
+P599,The False Prince (The Ascendance Trilogy #1),Technology,56.0,14,5,230,In stock,48.16,11076.8,1150
+P600,The Expatriates,Technology,44.58,13,2,263,In stock,38.7846,10200.3498,526
+P601,The Dream Thieves (The Raven Cycle #2),Fiction,34.5,15,1,298,In stock,29.325,8738.85,298
+P602,The Darkest Corners,Science,11.33,6,5,158,In stock,10.6502,1682.7316,790
+P603,The Crossover,Romance,38.77,21,4,127,In stock,30.628300000000003,3889.7941000000005,508
+P604,The 5th Wave (The 5th Wave #1),Technology,11.83,26,2,130,In stock,8.7542,1138.046,260
+P605,Tell the Wind and Fire,Romance,45.51,25,3,284,In stock,34.1325,9693.63,852
+P606,Tell Me Three Things,Technology,41.81,6,1,119,In stock,39.3014,4676.8666,119
+P607,Talking to Girls About Duran Duran: One Young Man's Quest for True Love and a Cooler Haircut,Science,25.15,23,4,196,In stock,19.365499999999997,3795.6379999999995,784
+P608,Siddhartha,History,34.22,19,5,467,In stock,27.7182,12944.3994,2335
+P609,Shiver (The Wolves of Mercy Falls #1),Science,16.23,24,5,231,In stock,12.334800000000001,2849.3388000000004,1155
+P610,Remember Me?,Romance,11.48,5,3,454,In stock,10.906,4951.3240000000005,1362
+P611,Red Dragon (Hannibal Lecter #1),History,23.37,15,3,278,In stock,19.8645,5522.331,834
+P612,Peak: Secrets from the New Science of Expertise,Science,16.28,10,2,425,In stock,14.652000000000001,6227.1,850
+P613,My Mother Was Nuts,History,31.63,16,4,451,In stock,26.5692,11982.7092,1804
+P614,Mexican Today: New and Rediscovered Recipes for Contemporary Kitchens,Technology,24.91,27,5,141,In stock,18.1843,2563.9863,705
+P615,Maybe Something Beautiful: How Art Transformed a Neighborhood,History,22.54,27,1,207,In stock,16.4542,3406.0194,207
+P616,Lola and the Boy Next Door (Anna and the French Kiss #2),Romance,23.63,9,4,357,In stock,21.5033,7676.6781,1428
+P617,Logan Kade (Fallen Crest High #5.5),Science,13.12,18,2,304,In stock,10.758399999999998,3270.5535999999993,608
+P618,Last One Home (New Beginnings #1),Romance,59.98,6,3,124,In stock,56.3812,6991.2688,372
+P619,Killing Floor (Jack Reacher #1),Technology,31.49,25,4,95,In stock,23.6175,2243.6625,380
+P620,Kill the Boy Band,Technology,15.52,21,5,207,In stock,12.2608,2537.9856,1035
+P621,Isla and the Happily Ever After (Anna and the French Kiss #3),History,48.13,18,5,487,In stock,39.4666,19220.2342,2435
+P622,If I Stay (If I Stay #1),Fiction,38.13,22,5,144,In stock,29.741400000000002,4282.761600000001,720
+P623,I Know Why the Caged Bird Sings (Maya Angelou's Autobiography #1),Fiction,36.55,14,2,331,In stock,31.433,10404.323,662
+P624,Harry Potter and the Deathly Hallows (Harry Potter #7),Fiction,23.32,15,1,257,In stock,19.822,5094.254,257
+P625,"Fruits Basket, Vol. 5 (Fruits Basket #5)",Technology,16.33,24,1,413,In stock,12.410799999999998,5125.660399999999,413
+P626,Foundation (Foundation (Publication Order) #1),Romance,32.42,7,1,421,In stock,30.1506,12693.4026,421
+P627,Fool Me Once,Romance,16.96,25,1,335,In stock,12.72,4261.2,335
+P628,Find Her (Detective D.D. Warren #8),Romance,22.37,22,1,140,In stock,17.4486,2442.804,140
+P629,Evicted: Poverty and Profit in the American City,Technology,42.27,16,1,123,In stock,35.506800000000005,4367.336400000001,123
+P630,Drama,Fiction,38.7,24,2,145,In stock,29.412000000000003,4264.740000000001,290
+P631,Dracula the Un-Dead,Fiction,35.63,9,5,35,In stock,32.423300000000005,1134.8155000000002,175
+P632,Digital Fortress,Technology,58.0,16,5,260,In stock,48.72,12667.199999999999,1300
+P633,"Death Note, Vol. 5: Whiteout (Death Note #5)",Romance,52.41,11,1,140,In stock,46.64489999999999,6530.285999999999,140
+P634,"Data, A Love Story: How I Gamed Online Dating to Meet My Match",Fiction,32.35,10,3,497,In stock,29.115000000000002,14470.155,1491
+P635,Critique of Pure Reason,Fiction,20.75,15,1,322,In stock,17.6375,5679.275,322
+P636,Booked,History,17.49,25,5,325,In stock,13.1175,4263.1875,1625
+P637,"Blue Lily, Lily Blue (The Raven Cycle #3)",Romance,34.13,23,5,250,In stock,26.280100000000004,6570.0250000000015,1250
+P638,Approval Junkie: Adventures in Caring Too Much,Science,58.81,18,5,134,In stock,48.2242,6462.0428,670
+P639,An Abundance of Katherines,Romance,10.0,18,5,366,In stock,8.2,3001.2,1830
+P640,America's War for the Greater Middle East: A Military History,History,51.22,18,2,169,In stock,42.0004,7098.067599999999,338
+P641,Alight (The Generations Trilogy #2),Fiction,58.59,25,4,132,In stock,43.9425,5800.410000000001,528
+P642,A Girl's Guide to Moving On (New Beginnings #2),Fiction,31.3,20,1,331,In stock,25.04,8288.24,331
+P643,A Game of Thrones (A Song of Ice and Fire #1),Technology,46.42,25,2,431,In stock,34.815,15005.265,862
+P644,A Feast for Crows (A Song of Ice and Fire #4),Technology,17.21,9,4,450,In stock,15.661100000000001,7047.495000000001,1800
+P645,A Clash of Kings (A Song of Ice and Fire #2),Romance,10.79,29,3,413,In stock,7.6609,3163.9517,1239
+P646,Vogue Colors A to Z: A Fashion Coloring Book,History,52.35,21,4,77,In stock,41.3565,3184.4505,308
+P647,The Shining (The Shining #1),History,27.88,5,3,482,In stock,26.485999999999997,12766.251999999999,1446
+P648,The Pilgrim's Progress,Science,50.26,9,2,124,In stock,45.736599999999996,5671.3384,248
+P649,The Perfect Play (Play by Play #1),History,59.99,5,3,201,In stock,56.990500000000004,11455.0905,603
+P650,The Passion of Dolssa,Technology,28.32,22,5,194,In stock,22.0896,4285.3824,970
+P651,The Jazz of Physics: The Secret Link Between Music and the Structure of the Universe,History,38.71,17,3,175,In stock,32.1293,5622.6275000000005,525
+P652,The Hunger Games (The Hunger Games #1),Technology,29.85,21,5,105,In stock,23.581500000000002,2476.0575000000003,525
+P653,The Hound of the Baskervilles (Sherlock Holmes #5),History,14.82,18,2,348,In stock,12.1524,4229.0352,696
+P654,The Gunning of America: Business and the Making of American Gun Culture,Technology,16.81,17,4,434,In stock,13.9523,6055.298199999999,1736
+P655,The Geography of Bliss: One Grump's Search for the Happiest Places in the World,Science,28.23,7,2,480,In stock,26.2539,12601.872000000001,960
+P656,The Demonists (Demonist #1),Fiction,52.11,20,2,302,In stock,41.688,12589.776,604
+P657,"The Demon Prince of Momochi House, Vol. 4 (The Demon Prince of Momochi House #4)",Technology,27.88,14,2,398,In stock,23.976799999999997,9542.766399999999,796
+P658,The Bone Hunters (Lexy Vaughan & Steven Macaulay #2),Technology,59.71,13,3,377,In stock,51.9477,19584.2829,1131
+P659,The Beast (Black Dagger Brotherhood #14),History,46.08,18,5,120,In stock,37.7856,4534.272,600
+P660,Some Women,Science,13.73,27,5,412,In stock,10.0229,4129.4348,2060
+P661,Shopaholic Ties the Knot (Shopaholic #3),Science,48.39,29,5,477,In stock,34.3569,16388.2413,2385
+P662,Paper and Fire (The Great Library #2),Science,49.45,27,5,29,In stock,36.0985,1046.8565,145
+P663,Outlander (Outlander #1),History,19.67,20,5,152,In stock,15.736,2391.8720000000003,760
+P664,"Orchestra of Exiles: The Story of Bronislaw Huberman, the Israel Philharmonic, and the One Thousand Jews He Saved from Nazi Horrors",Romance,12.36,21,3,458,In stock,9.764399999999998,4472.095199999999,1374
+P665,No One Here Gets Out Alive,Science,20.02,13,5,187,In stock,17.4174,3257.0538,935
+P666,Night Shift (Night Shift #1-20),History,12.75,28,4,433,In stock,9.18,3974.94,1732
+P667,Needful Things,Science,47.51,14,4,307,In stock,40.858599999999996,12543.590199999999,1228
+P668,Mockingjay (The Hunger Games #3),Romance,20.44,24,4,211,In stock,15.534400000000002,3277.7584,844
+P669,Misery,Romance,34.79,12,2,472,In stock,30.615199999999998,14450.374399999999,944
+P670,Little Women (Little Women #1),Science,28.07,7,4,426,In stock,26.1051,11120.7726,1704
+P671,It,Technology,25.01,10,3,54,In stock,22.509,1215.486,162
+P672,Harry Potter and the Sorcerer's Stone (Harry Potter #1),History,13.9,9,3,294,In stock,12.649000000000001,3718.8060000000005,882
+P673,Harry Potter and the Prisoner of Azkaban (Harry Potter #3),Romance,24.17,7,4,63,In stock,22.4781,1416.1203,252
+P674,Harry Potter and the Order of the Phoenix (Harry Potter #5),Romance,31.63,27,4,127,In stock,23.0899,2932.4173,508
+P675,Harry Potter and the Half-Blood Prince (Harry Potter #6),Romance,48.75,10,5,230,In stock,43.875,10091.25,1150
+P676,Harry Potter and the Chamber of Secrets (Harry Potter #2),Science,14.74,29,1,308,In stock,10.4654,3223.3432000000003,308
+P677,Gone with the Wind,Technology,32.49,15,3,42,In stock,27.616500000000002,1159.893,126
+P678,God Is Not Great: How Religion Poisons Everything,Fiction,27.8,23,1,265,In stock,21.406,5672.589999999999,265
+P679,Girl With a Pearl Earring,Fiction,26.77,14,1,47,In stock,23.022199999999998,1082.0434,47
+P680,"Fruits Basket, Vol. 4 (Fruits Basket #4)",Technology,50.44,23,4,432,In stock,38.8388,16778.3616,1728
+P681,Far From True (Promise Falls Trilogy #2),Science,34.93,25,2,300,In stock,26.197499999999998,7859.249999999999,600
+P682,Dark Lover (Black Dagger Brotherhood #1),Fiction,12.87,6,1,159,In stock,12.0978,1923.5502,159
+P683,Confessions of a Shopaholic (Shopaholic #1),Romance,48.94,16,2,390,In stock,41.1096,16032.744,780
+P684,Changing the Game (Play by Play #2),History,13.38,25,3,193,In stock,10.035,1936.755,579
+P685,Candide,Science,58.63,18,3,15,In stock,48.0766,721.149,45
+P686,Can You Keep a Secret?,Science,21.94,29,1,454,In stock,15.5774,7072.1396,454
+P687,Atlas Shrugged,Fiction,26.58,16,5,432,In stock,22.327199999999998,9645.3504,2160
+P688,Animal Farm,Fiction,57.22,29,3,295,In stock,40.6262,11984.729,885
+P689,A Walk to Remember,Technology,56.43,7,1,285,In stock,52.4799,14956.7715,285
+P690,A New Earth: Awakening to Your Life's Purpose,Science,55.65,17,5,393,In stock,46.189499999999995,18152.473499999996,1965
+P691,"A History of God: The 4,000-Year Quest of Judaism, Christianity, and Islam",Science,27.62,12,1,251,In stock,24.305600000000002,6100.7056,251
+P692,'Salem's Lot,Romance,49.56,9,4,38,In stock,45.0996,1713.7848000000001,152
+P693,Zero History (Blue Ant #3),Fiction,34.77,6,1,271,In stock,32.683800000000005,8857.3098,271
+P694,Wuthering Heights,Science,17.73,21,3,276,In stock,14.0067,3865.8492,828
+P695,World War Z: An Oral History of the Zombie War,Science,21.8,16,1,320,In stock,18.312,5859.84,320
+P696,Wild: From Lost to Found on the Pacific Crest Trail,Fiction,46.02,16,3,263,In stock,38.656800000000004,10166.7384,789
+P697,"Where'd You Go, Bernadette",Romance,18.13,29,1,497,In stock,12.8723,6397.5331,497
+P698,When You Are Engulfed in Flames,Romance,30.89,13,5,138,In stock,26.8743,3708.6534,690
+P699,We the People: The Modern-Day Figures Who Have Reshaped and Affirmed the Founding Fathers' Vision of America,Romance,31.95,11,3,497,In stock,28.435499999999998,14132.4435,1491
+P700,We Are All Completely Beside Ourselves,Science,24.04,14,1,179,In stock,20.6744,3700.7176,179
+P701,Walk the Edge (Thunder Road #2),Science,32.36,9,3,158,In stock,29.4476,4652.7208,474
+P702,Voyager (Outlander #3),Romance,21.07,6,5,374,In stock,19.8058,7407.3692,1870
+P703,Very Good Lives: The Fringe Benefits of Failure and the Importance of Imagination,Romance,50.66,21,3,223,In stock,40.0214,8924.7722,669
+P704,Vegan Vegetarian Omnivore: Dinner for Everyone at the Table,Romance,13.66,13,2,315,In stock,11.8842,3743.523,630
+P705,"Unstuffed: Decluttering Your Home, Mind, and Soul",Science,58.09,17,1,243,In stock,48.2147,11716.1721,243
+P706,Under the Banner of Heaven: A Story of Violent Faith,Romance,30.0,19,1,150,In stock,24.3,3645.0,150
+P707,Two Boys Kissing,History,32.74,6,2,229,In stock,30.7756,7047.6124,458
+P708,Twilight (Twilight #1),Technology,41.93,15,2,255,In stock,35.6405,9088.327500000001,510
+P709,Twenties Girl,Romance,42.8,16,2,71,In stock,35.952,2552.5919999999996,142
+P710,"Trespassing Across America: One Man's Epic, Never-Done-Before (and Sort of Illegal) Hike Across the Heartland",Technology,53.51,7,1,206,In stock,49.7643,10251.4458,206
+P711,Three-Martini Lunch,History,23.21,22,3,174,In stock,18.1038,3150.0612,522
+P712,"Thinking, Fast and Slow",Technology,21.14,28,1,195,In stock,15.2208,2968.056,195
+P713,The Wild Robot,Romance,56.07,30,3,262,In stock,39.249,10283.238000000001,786
+P714,"The Wicked + The Divine, Vol. 3: Commercial Suicide (The Wicked + The Divine)",Romance,14.41,18,3,366,In stock,11.8162,4324.7292,1098
+P715,The Undomestic Goddess,Technology,45.75,16,4,498,In stock,38.43,19138.14,1992
+P716,The Travelers,Science,15.77,24,1,390,In stock,11.985199999999999,4674.227999999999,390
+P717,The Tipping Point: How Little Things Can Make a Big Difference,Fiction,10.02,6,2,164,In stock,9.4188,1544.6832,328
+P718,The Thing About Jellyfish,Science,48.77,11,1,235,In stock,43.405300000000004,10200.2455,235
+P719,The Stand,Technology,57.86,30,2,265,In stock,40.501999999999995,10733.029999999999,530
+P720,The Smitten Kitchen Cookbook,Science,23.59,15,1,476,In stock,20.0515,9544.514000000001,476
+P721,The Silkworm (Cormoran Strike #2),Technology,23.05,23,5,342,In stock,17.7485,6069.987,1710
+P722,"The Sandman, Vol. 3: Dream Country (The Sandman (volumes) #3)",History,55.55,26,5,463,In stock,41.107,19032.541,2315
+P723,The Rose & the Dagger (The Wrath and the Dawn #2),Fiction,58.64,25,4,422,In stock,43.980000000000004,18559.56,1688
+P724,The Road to Little Dribbling: Adventures of an American in Britain (Notes From a Small Island #2),Romance,23.21,23,1,133,In stock,17.8717,2376.9361,133
+P725,The Rise of Theodore Roosevelt (Theodore Roosevelt #1),Fiction,42.57,23,3,158,In stock,32.7789,5179.0662,474
+P726,The Restaurant at the End of the Universe (Hitchhiker's Guide to the Galaxy #2),Science,10.92,15,1,152,In stock,9.282,1410.864,152
+P727,The Rest Is Noise: Listening to the Twentieth Century,Romance,34.77,16,1,96,In stock,29.2068,2803.8528,96
+P728,The Red Tent,Science,35.66,17,5,136,In stock,29.5978,4025.3008,680
+P729,The Purpose Driven Life: What on Earth Am I Here for?,History,37.19,19,3,66,In stock,30.1239,1988.1774,198
+P730,The Purest Hook (Second Circle Tattoos #3),History,12.25,22,1,346,In stock,9.555,3306.0299999999997,346
+P731,The Picture of Dorian Gray,Fiction,29.7,30,2,20,In stock,20.79,415.79999999999995,40
+P732,The Paris Wife,History,36.8,27,3,456,In stock,26.863999999999997,12249.983999999999,1368
+P733,The Obsession,Science,45.43,11,1,345,In stock,40.4327,13949.2815,345
+P734,The Nightingale,History,26.26,27,4,242,In stock,19.169800000000002,4639.091600000001,968
+P735,The New Guy (and Other Senior Year Distractions),Science,44.92,6,3,477,In stock,42.2248,20141.229600000002,1431
+P736,The Nanny Diaries (Nanny #1),History,52.53,12,5,271,In stock,46.2264,12527.3544,1355
+P737,The Name of God is Mercy,Romance,37.25,14,2,41,In stock,32.035,1313.435,82
+P738,The Maze Runner (The Maze Runner #1),Romance,20.93,9,1,411,In stock,19.0463,7828.029299999999,411
+P739,The Lover's Dictionary,Technology,58.09,24,2,157,In stock,44.1484,6931.2988000000005,314
+P740,The Lonely Ones,Fiction,43.59,6,5,442,In stock,40.9746,18110.7732,2210
+P741,The Lean Startup: How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses,Romance,33.92,22,3,28,In stock,26.457600000000003,740.8128,84
+P742,The Last Painting of Sara de Vos,Romance,55.55,30,2,26,In stock,38.885,1011.01,52
+P743,"The Land of 10,000 Madonnas",Technology,29.64,13,4,131,In stock,25.7868,3378.0708,524
+P744,The Infinities,Romance,27.41,17,1,390,In stock,22.7503,8872.617,390
+P745,The Husband's Secret,Technology,52.51,28,5,65,In stock,37.807199999999995,2457.468,325
+P746,The Hitchhiker's Guide to the Galaxy (Hitchhiker's Guide to the Galaxy #1),Romance,47.8,29,3,328,In stock,33.938,11131.664,984
+P747,The Guns of August,Technology,14.54,29,2,418,In stock,10.3234,4315.1812,836
+P748,The Guernsey Literary and Potato Peel Pie Society,Romance,49.53,6,1,297,In stock,46.5582,13827.7854,297
+P749,The Goldfinch,Fiction,43.58,12,3,468,In stock,38.3504,17947.9872,1404
+P750,The Giver (The Giver Quartet #1),Fiction,12.3,19,1,105,In stock,9.963000000000001,1046.115,105
+P751,The Girl with All the Gifts,Technology,49.47,14,3,221,In stock,42.544200000000004,9402.2682,663
+P752,The Girl Who Played with Fire (Millennium Trilogy #2),Fiction,22.14,17,2,189,In stock,18.3762,3473.1018000000004,378
+P753,The Girl Who Kicked the Hornet's Nest (Millennium Trilogy #3),Fiction,57.48,14,1,292,In stock,49.4328,14434.3776,292
+P754,The Exiled,Fiction,43.45,19,3,331,In stock,35.194500000000005,11649.379500000001,993
+P755,"The End of Faith: Religion, Terror, and the Future of Reason",Science,22.13,26,4,363,In stock,16.376199999999997,5944.560599999999,1452
+P756,"The Elegant Universe: Superstrings, Hidden Dimensions, and the Quest for the Ultimate Theory",Technology,13.03,16,4,27,In stock,10.9452,295.5204,108
+P757,"The Disappearing Spoon: And Other True Tales of Madness, Love, and the History of the World from the Periodic Table of the Elements",Fiction,57.35,27,5,18,In stock,41.8655,753.579,90
+P758,The Devil Wears Prada (The Devil Wears Prada #1),History,44.29,13,1,455,In stock,38.5323,17532.1965,455
+P759,The Demon-Haunted World: Science as a Candle in the Dark,Technology,52.25,13,4,321,In stock,45.457499999999996,14591.857499999998,1284
+P760,The Day the Crayons Came Home (Crayons),Romance,26.33,21,5,333,In stock,20.8007,6926.6331,1665
+P761,The Da Vinci Code (Robert Langdon #2),History,22.96,30,2,360,In stock,16.072,5785.92,720
+P762,The Cuckoo's Calling (Cormoran Strike #1),Technology,19.21,28,1,456,In stock,13.8312,6307.0272,456
+P763,The Complete Stories and Poems (The Works of Edgar Allan Poe [Cameo Edition]),Fiction,26.78,22,4,138,In stock,20.8884,2882.5992,552
+P764,The Complete Poems,Fiction,41.32,11,5,36,In stock,36.7748,1323.8928,180
+P765,The Catcher in the Rye,Technology,24.55,27,1,221,In stock,17.9215,3960.6515000000004,221
+P766,The Cat in the Hat (Beginner Books B-1),Romance,16.26,28,2,115,In stock,11.7072,1346.328,230
+P767,The Case for Christ (Cases for Christianity),Fiction,47.84,24,1,331,In stock,36.3584,12034.630400000002,331
+P768,The Book Thief,Romance,53.49,30,2,461,In stock,37.443,17261.222999999998,922
+P769,The Book of Basketball: The NBA According to The Sports Guy,Technology,44.84,15,5,92,In stock,38.114000000000004,3506.4880000000003,460
+P770,The Blind Side: Evolution of a Game,Technology,53.71,8,5,41,In stock,49.4132,2025.9412000000002,205
+P771,The Autobiography of Malcolm X,Romance,23.43,15,2,269,In stock,19.9155,5357.2695,538
+P772,"The Art of Simple Food: Notes, Lessons, and Recipes from a Delicious Revolution",Technology,34.32,8,3,11,In stock,31.5744,347.3184,33
+P773,The Art of Fielding,Romance,22.1,23,1,204,In stock,17.017000000000003,3471.4680000000008,204
+P774,"Surely You're Joking, Mr. Feynman!: Adventures of a Curious Character",Fiction,25.83,5,2,136,In stock,24.5385,3337.236,272
+P775,Stiff: The Curious Lives of Human Cadavers,Science,36.74,10,3,100,In stock,33.066,3306.6000000000004,300
+P776,Spilled Milk: Based on a True Story,Technology,49.51,15,1,323,In stock,42.0835,13592.9705,323
+P777,Something Borrowed (Darcy & Rachel #1),Fiction,48.96,9,5,383,In stock,44.5536,17064.0288,1915
+P778,Something Blue (Darcy & Rachel #2),Fiction,54.62,24,1,287,In stock,41.5112,11913.7144,287
+P779,Soldier (Talon #3),Technology,24.72,18,2,119,In stock,20.2704,2412.1776,238
+P780,Shopaholic & Baby (Shopaholic #5),Fiction,46.45,6,2,51,In stock,43.663000000000004,2226.813,102
+P781,Seven Days in the Art World,Technology,52.33,12,2,450,In stock,46.050399999999996,20722.679999999997,900
+P782,Seven Brief Lessons on Physics,Romance,30.6,11,4,273,In stock,27.234,7434.8820000000005,1092
+P783,Scarlet (The Lunar Chronicles #2),History,14.57,26,4,101,In stock,10.7818,1088.9618,404
+P784,Sarah's Key,Romance,46.29,5,1,158,In stock,43.9755,6948.129,158
+P785,"Saga, Volume 3 (Saga (Collected Editions) #3)",Romance,21.57,8,5,134,In stock,19.8444,2659.1496,670
+P786,Running with Scissors,Technology,12.91,16,4,69,In stock,10.8444,748.2636,276
+P787,Rogue Lawyer (Rogue Lawyer #1),Technology,50.11,20,3,348,In stock,40.088,13950.624,1044
+P788,"Rise of the Rocket Girls: The Women Who Propelled Us, from Missiles to the Moon to Mars",Romance,41.67,9,4,135,In stock,37.9197,5119.1595,540
+P789,Rework,Fiction,44.88,20,2,114,In stock,35.904,4093.0560000000005,228
+P790,Reservations for Two,Romance,11.1,9,3,272,In stock,10.100999999999999,2747.4719999999998,816
+P791,Red: The True Story of Red Riding Hood,Science,28.54,13,3,47,In stock,24.8298,1167.0005999999998,141
+P792,Ready Player One,History,19.07,25,4,334,In stock,14.3025,4777.035,1336
+P793,Quiet: The Power of Introverts in a World That Can't Stop Talking,Fiction,43.55,11,1,133,In stock,38.759499999999996,5155.013499999999,133
+P794,Prodigy: The Graphic Novel (Legend: The Graphic Novel #2),Fiction,43.63,25,3,91,In stock,32.722500000000004,2977.7475000000004,273
+P795,Persepolis: The Story of a Childhood (Persepolis #1-2),Fiction,39.13,14,1,81,In stock,33.6518,2725.7958000000003,81
+P796,Packing for Mars: The Curious Science of Life in the Void,Romance,56.68,23,2,321,In stock,43.6436,14009.5956,642
+P797,Outliers: The Story of Success,Romance,14.16,22,1,212,In stock,11.0448,2341.4976,212
+P798,Original Fake,Technology,31.45,14,3,53,In stock,27.046999999999997,1433.4909999999998,159
+P799,Orange Is the New Black,Science,24.61,13,2,487,In stock,21.4107,10427.0109,974
+P800,One for the Money (Stephanie Plum #1),Technology,32.87,29,2,290,In stock,23.337699999999998,6767.932999999999,580
+P801,Notes from a Small Island (Notes From a Small Island #1),Romance,40.17,11,1,241,In stock,35.7513,8616.0633,241
+P802,Night (The Night Trilogy #1),History,13.51,19,1,138,In stock,10.9431,1510.1478,138
+P803,Neither Here nor There: Travels in Europe,Technology,38.95,6,3,127,In stock,36.613,4649.851,381
+P804,Naked,Technology,31.69,7,3,103,In stock,29.471700000000002,3035.5851000000002,309
+P805,Morning Star (Red Rising #3),Fiction,29.4,8,1,412,In stock,27.048,11143.776,412
+P806,"Miracles from Heaven: A Little Girl, Her Journey to Heaven, and Her Amazing Story of Healing",Science,57.83,22,1,216,In stock,45.1074,9743.1984,216
+P807,Midnight Riot (Peter Grant/ Rivers of London - books #1),Fiction,55.46,10,2,200,In stock,49.914,9982.800000000001,400
+P808,Me Talk Pretty One Day,Romance,57.6,17,2,442,In stock,47.808,21131.136,884
+P809,Manuscript Found in Accra,History,34.98,11,2,465,In stock,31.132199999999997,14476.472999999998,930
+P810,Lust & Wonder,Technology,11.87,22,2,495,In stock,9.2586,4583.007,990
+P811,Lila (Gilead #3),History,12.47,29,3,242,In stock,8.8537,2142.5954,726
+P812,"Life, the Universe and Everything (Hitchhiker's Guide to the Galaxy #3)",Science,33.26,15,2,49,In stock,28.270999999999997,1385.2789999999998,98
+P813,Life Without a Recipe,History,59.04,23,5,499,In stock,45.4608,22684.9392,2495
+P814,Life After Life,Fiction,26.13,24,2,44,In stock,19.8588,873.7872,88
+P815,Letter to a Christian Nation,Romance,22.2,15,1,274,In stock,18.869999999999997,5170.379999999999,274
+P816,Let's Pretend This Never Happened: A Mostly True Memoir,History,45.11,5,1,160,In stock,42.8545,6856.72,160
+P817,Legend (Legend #1),Romance,43.69,7,4,110,In stock,40.631699999999995,4469.486999999999,440
+P818,"Lean In: Women, Work, and the Will to Lead",Romance,25.02,12,1,294,In stock,22.017599999999998,6473.1744,294
+P819,"Lamb: The Gospel According to Biff, Christ's Childhood Pal",History,55.5,20,5,89,In stock,44.4,3951.6,445
+P820,Lady Renegades (Rebel Belle #3),Fiction,53.04,17,5,21,In stock,44.0232,924.4872,105
+P821,Jurassic Park (Jurassic Park #1),Science,44.97,9,1,44,In stock,40.9227,1800.5988,44
+P822,It's Never Too Late to Begin Again: Discovering Creativity and Meaning at Midlife and Beyond,Technology,42.38,22,1,391,In stock,33.056400000000004,12925.0524,391
+P823,Is Everyone Hanging Out Without Me? (And Other Concerns),Romance,20.11,11,3,202,In stock,17.8979,3615.3758,606
+P824,Into the Wild,Romance,56.7,16,5,295,In stock,47.628,14050.26,1475
+P825,Inferno (Robert Langdon #4),Romance,41.0,27,5,419,In stock,29.93,12540.67,2095
+P826,"In the Garden of Beasts: Love, Terror, and an American Family in Hitler's Berlin",History,28.85,14,3,485,In stock,24.811,12033.335,1455
+P827,If I Run (If I Run #1),Romance,49.97,5,4,77,In stock,47.4715,3655.3055,308
+P828,I've Got Your Number,Science,19.69,11,1,211,In stock,17.5241,3697.5851000000002,211
+P829,I Am Malala: The Girl Who Stood Up for Education and Was Shot by the Taliban,Romance,28.88,18,2,466,In stock,23.6816,11035.6256,932
+P830,Hungry Girl Clean & Hungry: Easy All-Natural Recipes for Healthy Eating in the Real World,Romance,33.14,5,3,468,In stock,31.483,14734.044,1404
+P831,"House of Lost Worlds: Dinosaurs, Dynasties, and the Story of Life on Earth",Fiction,43.7,20,2,164,In stock,34.96,5733.4400000000005,328
+P832,House of Leaves,History,54.89,28,1,281,In stock,39.5208,11105.3448,281
+P833,Horrible Bear!,History,37.52,5,2,100,In stock,35.644000000000005,3564.4000000000005,200
+P834,Holidays on Ice,History,51.07,12,2,404,In stock,44.9416,18156.4064,808
+P835,Heir to the Sky,Science,44.07,7,4,98,In stock,40.9851,4016.5398000000005,392
+P836,Green Eggs and Ham (Beginner Books B-16),History,10.79,23,4,401,In stock,8.3083,3331.6283,1604
+P837,"Grayson, Vol 3: Nemesis (Grayson #3)",Romance,42.72,30,1,323,In stock,29.904,9658.992,323
+P838,Gratitude,History,26.66,7,5,411,In stock,24.7938,10190.2518,2055
+P839,Gone Girl,Romance,37.6,30,5,327,In stock,26.32,8606.64,1635
+P840,Golden (Heart of Dread #3),History,42.21,16,4,480,In stock,35.4564,17019.072,1920
+P841,Girl in the Blue Coat,Technology,46.83,18,2,87,In stock,38.4006,3340.8522,174
+P842,"Fruits Basket, Vol. 3 (Fruits Basket #3)",Science,45.17,28,2,159,In stock,32.522400000000005,5171.061600000001,318
+P843,"Friday Night Lights: A Town, a Team, and a Dream",Technology,51.22,6,3,79,In stock,48.1468,3803.5971999999997,237
+P844,Fire Bound (Sea Haven/Sisters of the Heart #5),History,21.28,11,4,478,In stock,18.9392,9052.9376,1912
+P845,Fifty Shades Freed (Fifty Shades #3),Technology,15.36,29,5,390,In stock,10.9056,4253.184,1950
+P846,Fellside,History,38.62,8,1,125,In stock,35.5304,4441.3,125
+P847,Extreme Prey (Lucas Davenport #26),Technology,25.4,28,3,11,In stock,18.288,201.168,33
+P848,Eragon (The Inheritance Cycle #1),Romance,43.87,12,3,174,In stock,38.605599999999995,6717.374399999999,522
+P849,Eclipse (Twilight #3),History,18.74,11,1,275,In stock,16.6786,4586.615,275
+P850,Dune (Dune #1),Fiction,54.86,13,1,71,In stock,47.7282,3388.7022,71
+P851,Dracula,History,52.62,19,3,116,In stock,42.6222,4944.1752,348
+P852,Do Androids Dream of Electric Sheep? (Blade Runner #1),Technology,51.48,28,1,400,In stock,37.065599999999996,14826.239999999998,400
+P853,Disrupted: My Misadventure in the Start-Up Bubble,Science,15.28,14,5,467,In stock,13.140799999999999,6136.753599999999,2335
+P854,Dead Wake: The Last Crossing of the Lusitania,Romance,39.24,17,5,24,In stock,32.5692,781.6608000000001,120
+P855,"David and Goliath: Underdogs, Misfits, and the Art of Battling Giants",Romance,17.81,11,1,394,In stock,15.8509,6245.254599999999,394
+P856,Darkfever (Fever #1),Romance,56.02,11,1,89,In stock,49.857800000000005,4437.3442000000005,89
+P857,Dark Places,Fiction,23.9,25,5,301,In stock,17.924999999999997,5395.424999999999,1505
+P858,Crazy Rich Asians (Crazy Rich Asians #1),Technology,49.13,27,5,145,In stock,35.864900000000006,5200.410500000001,725
+P859,Counting Thyme,History,10.62,23,1,198,In stock,8.177399999999999,1619.1251999999997,198
+P860,Cosmos,Science,36.17,24,2,60,In stock,27.489200000000004,1649.3520000000003,120
+P861,Civilization and Its Discontents,Technology,59.95,21,2,63,In stock,47.3605,2983.7115000000003,126
+P862,Cinder (The Lunar Chronicles #1),Fiction,26.09,5,1,192,In stock,24.7855,4758.816,192
+P863,Catastrophic Happiness: Finding Joy in Childhood's Messy Years,History,37.35,24,2,323,In stock,28.386000000000003,9168.678000000002,646
+P864,Career of Evil (Cormoran Strike #3),Science,24.72,24,2,443,In stock,18.7872,8322.729599999999,886
+P865,Breaking Dawn (Twilight #4),Science,35.28,23,5,243,In stock,27.1656,6601.2408000000005,1215
+P866,Brave Enough,Science,51.32,14,5,88,In stock,44.1352,3883.8976,440
+P867,Boy Meets Boy,Romance,21.12,16,3,92,In stock,17.7408,1632.1536,276
+P868,"Born to Run: A Hidden Tribe, Superathletes, and the Greatest Race the World Has Never Seen",History,27.35,17,2,390,In stock,22.7005,8853.195000000002,780
+P869,Blink: The Power of Thinking Without Thinking,Technology,21.74,21,5,374,In stock,17.174599999999998,6423.300399999999,1870
+P870,Black Flags: The Rise of ISIS,Fiction,40.87,18,1,370,In stock,33.5134,12399.957999999999,370
+P871,"Black Butler, Vol. 1 (Black Butler #1)",Fiction,49.31,21,1,469,In stock,38.9549,18269.8481,469
+P872,Big Little Lies,Romance,22.11,25,1,399,In stock,16.5825,6616.4175,399
+P873,Between Shades of Gray,Romance,20.79,19,5,477,In stock,16.8399,8032.6323,2385
+P874,Best of My Love (Fool's Gold #20),History,27.41,29,2,374,In stock,19.461100000000002,7278.451400000001,748
+P875,Beowulf,History,38.35,5,2,470,In stock,36.432500000000005,17123.275,940
+P876,Beautiful Creatures (Caster Chronicles #1),Technology,21.55,23,5,122,In stock,16.5935,2024.407,610
+P877,Awkward,Technology,38.02,6,2,214,In stock,35.738800000000005,7648.103200000001,428
+P878,Ash,History,22.06,27,4,413,In stock,16.1038,6650.8694,1652
+P879,Are We There Yet?,Fiction,10.66,26,3,337,In stock,7.8884,2658.3908,1011
+P880,Are We Smart Enough to Know How Smart Animals Are?,Technology,56.58,21,1,337,In stock,44.6982,15063.2934,337
+P881,Annie on My Mind,History,36.83,21,5,35,In stock,29.0957,1018.3495,175
+P882,And Then There Were None,Science,35.01,21,2,463,In stock,27.657899999999998,12805.607699999999,926
+P883,A Walk in the Woods: Rediscovering America on the Appalachian Trail,Romance,30.48,19,4,418,In stock,24.6888,10319.9184,1672
+P884,A Visit from the Goon Squad,Romance,14.08,15,5,22,In stock,11.968,263.296,110
+P885,A Storm of Swords (A Song of Ice and Fire #3),History,31.22,18,2,303,In stock,25.6004,7756.9212,606
+P886,A Heartbreaking Work of Staggering Genius,Fiction,54.29,5,5,474,In stock,51.5755,24446.787,2370
+P887,8 Keys to Mental Health Through Exercise,History,31.04,22,1,330,In stock,24.211199999999998,7989.695999999999,330
+P888,#GIRLBOSS,History,50.96,8,1,289,In stock,46.8832,13549.2448,289
+P889,"The Suffragettes (Little Black Classics, #96)",Romance,11.89,7,2,196,In stock,11.0577,2167.3092,392
+P890,The Sense of an Ending,Fiction,31.38,14,3,209,In stock,26.9868,5640.2411999999995,627
+P891,"The Sandman, Vol. 2: The Doll's House (The Sandman (volumes) #2)",Fiction,54.81,18,1,448,In stock,44.9442,20135.0016,448
+P892,The Course of Love,Science,16.78,21,3,39,In stock,13.256200000000002,516.9918,117
+P893,Sugar Rush (Offensive Line #2),History,24.42,11,1,274,In stock,21.733800000000002,5955.061200000001,274
+P894,"Saga, Volume 2 (Saga (Collected Editions) #2)",Fiction,11.75,6,3,228,In stock,11.045,2518.2599999999998,684
+P895,"Run, Spot, Run: The Ethics of Keeping Pets",History,20.02,7,1,153,In stock,18.6186,2848.6458000000002,153
+P896,New Moon (Twilight #2),Science,12.86,21,4,88,In stock,10.1594,894.0272,352
+P897,Life,Technology,31.58,29,5,145,In stock,22.421799999999998,3251.1609999999996,725
+P898,Kindle Paperwhite User's Guide,Science,34.0,6,3,42,In stock,31.96,1342.32,126
+P899,H is for Hawk,Science,57.42,22,5,76,In stock,44.7876,3403.8576,380
+P900,Girl Online On Tour (Girl Online #2),History,53.47,15,1,301,In stock,45.4495,13680.299500000001,301
+P901,"Fruits Basket, Vol. 2 (Fruits Basket #2)",Fiction,11.64,24,5,330,In stock,8.846400000000001,2919.3120000000004,1650
+P902,Diary of a Minecraft Zombie Book 1: A Scare of a Dare (An Unofficial Minecraft Book),Science,52.88,13,4,358,In stock,46.0056,16470.0048,1432
+P903,"Y: The Last Man, Vol. 1: Unmanned (Y: The Last Man #1)",Romance,18.51,24,4,34,In stock,14.067600000000002,478.2984000000001,136
+P904,While You Were Mine,Romance,41.32,7,5,495,In stock,38.4276,19021.662,2475
+P905,Where Lightning Strikes (Bleeding Stars #3),Fiction,39.77,16,3,460,In stock,33.406800000000004,15367.128000000002,1380
+P906,When I'm Gone,Technology,51.96,9,3,103,In stock,47.2836,4870.2108,309
+P907,Ways of Seeing,History,39.51,5,5,394,In stock,37.5345,14788.593,1970
+P908,"Vampire Knight, Vol. 1 (Vampire Knight #1)",Fiction,15.4,11,1,149,In stock,13.706,2042.194,149
+P909,Vampire Girl (Vampire Girl #1),History,53.82,20,2,472,In stock,43.056,20322.431999999997,944
+P910,Twenty Love Poems and a Song of Despair,Romance,30.95,11,4,87,In stock,27.5455,2396.4585,348
+P911,Travels with Charley: In Search of America,Technology,57.82,5,5,176,In stock,54.929,9667.504,880
+P912,Three Wishes (River of Time: California #1),Technology,44.18,27,2,295,In stock,32.251400000000004,9514.163,590
+P913,This One Moment (Pushing Limits #1),History,48.71,24,1,379,In stock,37.0196,14030.428399999999,379
+P914,The Zombie Room,Fiction,19.69,13,5,398,In stock,17.130300000000002,6817.859400000001,1990
+P915,"The Wicked + The Divine, Vol. 1: The Faust Act (The Wicked + The Divine)",Technology,36.52,25,2,127,In stock,27.39,3478.53,254
+P916,The Tumor,History,41.56,18,5,388,In stock,34.0792,13222.7296,1940
+P917,The Story of Hong Gildong,Romance,43.19,9,4,112,In stock,39.3029,4401.9248,448
+P918,The Silent Wife,Science,12.34,14,5,73,In stock,10.612400000000001,774.7052000000001,365
+P919,The Silent Twin (Detective Jennifer Knight #3),History,36.25,17,3,477,In stock,30.0875,14351.7375,1431
+P920,The Selfish Gene,Romance,29.45,19,1,315,In stock,23.8545,7514.1675000000005,315
+P921,The Secret Healer,Romance,34.56,12,3,376,In stock,30.4128,11435.212800000001,1128
+P922,"The Sandman, Vol. 1: Preludes and Nocturnes (The Sandman (volumes) #1)",Science,54.12,30,3,440,In stock,37.884,16668.96,1320
+P923,The Republic,Fiction,33.78,6,3,313,In stock,31.7532,9938.7516,939
+P924,The Odyssey,Science,29.64,13,3,118,In stock,25.7868,3042.8424,354
+P925,The No. 1 Ladies' Detective Agency (No. 1 Ladies' Detective Agency #1),Romance,57.7,24,4,317,In stock,43.852000000000004,13901.084,1268
+P926,The Nicomachean Ethics,Romance,36.34,24,1,154,In stock,27.6184,4253.2336000000005,154
+P927,The Name of the Wind (The Kingkiller Chronicle #1),Science,50.59,14,3,78,In stock,43.507400000000004,3393.5772,234
+P928,The Mirror & the Maze (The Wrath and the Dawn #1.5),Fiction,29.38,26,1,479,In stock,21.7412,10414.0348,479
+P929,The Little Prince,Romance,45.42,9,2,154,In stock,41.3322,6365.1588,308
+P930,The Light of the Fireflies,History,54.43,22,1,348,In stock,42.4554,14774.4792,348
+P931,The Last Girl (The Dominion Trilogy #1),Fiction,36.26,15,2,244,In stock,30.820999999999998,7520.324,488
+P932,The Iliad,History,16.16,18,1,430,In stock,13.2512,5698.0160000000005,430
+P933,The Hook Up (Game On #1),Technology,36.29,23,5,315,In stock,27.9433,8802.1395,1575
+P934,The Haters,Technology,27.89,22,5,44,In stock,21.7542,957.1848,220
+P935,The Girl You Lost,Science,12.29,21,5,63,In stock,9.7091,611.6732999999999,315
+P936,The Girl In The Ice (DCI Erika Foster #1),Technology,15.85,6,3,359,In stock,14.899,5348.741,1077
+P937,The End of the Jesus Era (An Investigation #1),History,14.4,23,1,81,In stock,11.088000000000001,898.128,81
+P938,The Edge of Reason (Bridget Jones #2),History,19.18,12,4,167,In stock,16.8784,2818.6928,668
+P939,The Complete Maus (Maus #1-2),Fiction,10.64,19,3,248,In stock,8.618400000000001,2137.3632000000002,744
+P940,The Communist Manifesto,Technology,14.76,26,3,278,In stock,10.9224,3036.4272,834
+P941,The Bhagavad Gita,Technology,57.49,22,3,477,In stock,44.842200000000005,21389.729400000004,1431
+P942,The Bette Davis Club,Fiction,30.66,17,3,248,In stock,25.4478,6311.0544,744
+P943,The Art of Not Breathing,Romance,40.83,24,4,214,In stock,31.0308,6640.5912,856
+P944,Taking Shots (Assassins #1),History,18.88,26,2,14,In stock,13.9712,195.5968,28
+P945,Starlark,History,25.83,22,3,493,In stock,20.147399999999998,9932.668199999998,1479
+P946,"Skip Beat!, Vol. 01 (Skip Beat! #1)",Science,42.12,17,3,46,In stock,34.959599999999995,1608.1415999999997,138
+P947,Sister Sable (The Mad Queen #1),Science,13.33,16,3,156,In stock,11.1972,1746.7632,468
+P948,Shatter Me (Shatter Me #1),Technology,42.4,18,1,89,In stock,34.768,3094.352,89
+P949,Shameless,Fiction,58.35,27,3,150,In stock,42.5955,6389.325,450
+P950,Shadow Rites (Jane Yellowrock #10),Fiction,21.72,9,4,423,In stock,19.7652,8360.6796,1692
+P951,Settling the Score (The Summer Games #1),History,44.91,10,2,323,In stock,40.419,13055.337,646
+P952,Sense and Sensibility,Science,37.46,12,1,412,In stock,32.964800000000004,13581.497600000002,412
+P953,"Saga, Volume 1 (Saga (Collected Editions) #1)",Romance,28.48,17,1,448,In stock,23.6384,10590.003200000001,448
+P954,"Rhythm, Chord & Malykhin",Fiction,28.34,18,2,141,In stock,23.238799999999998,3276.6708,282
+P955,"Rat Queens, Vol. 1: Sass & Sorcery (Rat Queens (Collected Editions) #1-5)",Science,46.96,29,5,482,In stock,33.3416,16070.6512,2410
+P956,Paradise Lost (Paradise #1),Technology,24.96,22,1,150,In stock,19.4688,2920.32,150
+P957,"Paper Girls, Vol. 1 (Paper Girls #1-5)",Technology,21.71,7,4,137,In stock,20.1903,2766.0711,548
+P958,"Ouran High School Host Club, Vol. 1 (Ouran High School Host Club #1)",Fiction,29.87,18,3,296,In stock,24.4934,7250.0464,888
+P959,Origins (Alphas 0.5),Technology,28.99,6,1,319,In stock,27.2506,8692.9414,319
+P960,One Second (Seven #7),Science,52.94,17,2,342,In stock,43.9402,15027.5484,684
+P961,On the Road (Duluoz Legend),History,32.36,27,3,142,In stock,23.622799999999998,3354.4375999999997,426
+P962,Old Records Never Die: One Man's Quest for His Vinyl and His Past,History,55.66,28,2,128,In stock,40.075199999999995,5129.625599999999,256
+P963,Off Sides (Off #1),Romance,39.45,11,5,297,In stock,35.1105,10427.818500000001,1485
+P964,Of Mice and Men,Technology,47.11,30,2,231,In stock,32.977000000000004,7617.687000000001,462
+P965,Myriad (Prentor #1),Technology,58.75,15,4,285,In stock,49.9375,14232.1875,1140
+P966,My Perfect Mistake (Over the Top #1),History,38.92,18,2,73,In stock,31.9144,2329.7512,146
+P967,"Ms. Marvel, Vol. 1: No Normal (Ms. Marvel (2014-2015) #1)",Technology,39.39,16,4,215,In stock,33.0876,7113.834000000001,860
+P968,Meditations,History,25.89,6,2,214,In stock,24.3366,5208.0324,428
+P969,Matilda,Science,28.34,30,1,191,In stock,19.838,3789.058,191
+P970,Lost Among the Living,Romance,27.7,23,4,145,In stock,21.329,3092.705,580
+P971,Lord of the Flies,Technology,24.89,9,3,113,In stock,22.649900000000002,2559.4387,339
+P972,Listen to Me (Fusion #1),Romance,58.99,22,3,269,In stock,46.0122,12377.2818,807
+P973,Kitchens of the Great Midwest,Fiction,57.2,20,5,205,In stock,45.760000000000005,9380.800000000001,1025
+P974,Jane Eyre,Technology,38.43,25,5,30,In stock,28.822499999999998,864.675,150
+P975,Imperfect Harmony,Fiction,34.74,30,4,68,In stock,24.318,1653.624,272
+P976,Icing (Aces Hockey #2),Technology,40.44,26,4,376,In stock,29.925599999999996,11252.025599999999,1504
+P977,"Hawkeye, Vol. 1: My Life as a Weapon (Hawkeye #1)",Fiction,45.24,13,3,440,In stock,39.3588,17317.872,1320
+P978,Having the Barbarian's Baby (Ice Planet Barbarians #7.5),Science,34.96,27,4,442,In stock,25.5208,11280.1936,1768
+P979,"Giant Days, Vol. 1 (Giant Days #1-4)",Romance,56.76,30,4,47,In stock,39.732,1867.404,188
+P980,"Fruits Basket, Vol. 1 (Fruits Basket #1)",Fiction,40.28,28,5,44,In stock,29.0016,1276.0704,220
+P981,Frankenstein,Fiction,38.0,23,2,267,In stock,29.259999999999998,7812.419999999999,534
+P982,Forever Rockers (The Rocker #12),Fiction,28.8,22,3,413,In stock,22.464,9277.632,1239
+P983,Fighting Fate (Fighting #6),History,39.24,23,3,474,In stock,30.2148,14321.815200000001,1422
+P984,Emma,Technology,32.93,25,2,374,In stock,24.697499999999998,9236.865,748
+P985,"Eat, Pray, Love",Technology,51.32,12,3,216,In stock,45.1616,9754.9056,648
+P986,Deep Under (Walker Security #1),Science,47.09,18,5,359,In stock,38.613800000000005,13862.354200000002,1795
+P987,Choosing Our Religion: The Spiritual Lives of America's Nones,Fiction,28.42,10,4,153,In stock,25.578000000000003,3913.4340000000007,612
+P988,Charlie and the Chocolate Factory (Charlie Bucket #1),Science,22.85,12,3,200,In stock,20.108,4021.6,600
+P989,Charity's Cross (Charles Towne Belles #4),Science,41.24,29,1,173,In stock,29.2804,5065.5092,173
+P990,Bright Lines,Romance,39.07,6,5,95,In stock,36.7258,3488.951,475
+P991,Bridget Jones's Diary (Bridget Jones #1),History,29.82,20,1,149,In stock,23.856,3554.5440000000003,149
+P992,Bounty (Colorado Mountain #7),Science,37.26,26,4,260,In stock,27.5724,7168.824,1040
+P993,Blood Defense (Samantha Brinkman #1),Science,20.3,6,3,24,In stock,19.082,457.968,72
+P994,"Bleach, Vol. 1: Strawberry and the Soul Reapers (Bleach #1)",Fiction,34.65,14,5,270,In stock,29.799,8045.73,1350
+P995,Beyond Good and Evil,History,43.38,22,1,233,In stock,33.836400000000005,7883.881200000001,233
+P996,Alice in Wonderland (Alice's Adventures in Wonderland #1),Fiction,55.53,11,1,294,In stock,49.4217,14529.979800000001,294
+P997,"Ajin: Demi-Human, Volume 1 (Ajin: Demi-Human #1)",History,57.06,23,4,335,In stock,43.9362,14718.627,1340
+P998,A Spy's Devotion (The Regency Spies of London #1),Science,16.97,29,5,242,In stock,12.0487,2915.7854,1210
+P999,1st to Die (Women's Murder Club #1),Technology,53.98,16,1,190,In stock,45.343199999999996,8615.207999999999,190
+P1000,"1,000 Places to See Before You Die",History,26.08,24,5,35,In stock,19.8208,693.728,175

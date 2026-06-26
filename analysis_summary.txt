@@ -1,0 +1,4 @@
+PRODUCT ANALYSIS SUMMARY
+==============================
+Total Products: 1000
+Average Price: 35.07
